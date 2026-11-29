@@ -1,6 +1,6 @@
 {
   "slug": "ashhart-tensorfold",
-  "featuredDate": "2026-11-14",
+  "featuredDate": "2026-11-29",
   "fullName": "ashhart/TensorFold",
   "name": "TensorFold",
   "owner": "ashhart",
@@ -8,12 +8,12 @@
   "homepage": "https://tensorfold.dev",
   "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
   "language": "Zig",
-  "stars": 2082,
-  "forks": 405,
-  "openIssues": 564,
+  "stars": 2526,
+  "forks": 572,
+  "openIssues": 539,
   "createdAt": "2026-06-19T20:27:39Z",
-  "updatedAt": "2026-11-14T07:26:48Z",
-  "pushedAt": "2026-11-14T07:30:36Z",
+  "updatedAt": "2026-11-29T08:37:03Z",
+  "pushedAt": "2026-11-29T08:29:42Z",
   "topics": [
     "ai",
     "ai-tools",
@@ -30,7 +30,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 96,
+  "qualityScore": 97,
   "relevanceScore": 62,
-  "totalScore": 89
+  "totalScore": 90
 }

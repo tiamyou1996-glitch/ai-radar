@@ -1,6 +1,6 @@
 {
   "slug": "josssphzhou-poki",
-  "featuredDate": "2026-11-27",
+  "featuredDate": "2026-11-29",
   "fullName": "JosssphZhou/poki",
   "name": "poki",
   "owner": "JosssphZhou",
@@ -8,12 +8,12 @@
   "homepage": "https://poki.bot",
   "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
   "language": "Swift",
-  "stars": 2181,
-  "forks": 303,
-  "openIssues": 136,
+  "stars": 2238,
+  "forks": 307,
+  "openIssues": 156,
   "createdAt": "2026-11-05T15:04:31Z",
-  "updatedAt": "2026-11-27T09:35:07Z",
-  "pushedAt": "2026-11-27T09:32:13Z",
+  "updatedAt": "2026-11-29T08:32:58Z",
+  "pushedAt": "2026-11-29T08:33:26Z",
   "topics": [
     "ai-agents",
     "ai-assistant",
@@ -43,7 +43,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 96,
+  "qualityScore": 97,
   "relevanceScore": 69,
   "totalScore": 91
 }
