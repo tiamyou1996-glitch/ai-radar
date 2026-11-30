@@ -1,6 +1,6 @@
 {
   "slug": "hkuds-vibe-trading",
-  "featuredDate": "2026-09-23",
+  "featuredDate": "2026-11-30",
   "fullName": "HKUDS/Vibe-Trading",
   "name": "Vibe-Trading",
   "owner": "HKUDS",
@@ -8,12 +8,12 @@
   "homepage": "https://vibetrading.wiki/",
   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
   "language": "Python",
-  "stars": 33860,
-  "forks": 5519,
-  "openIssues": 22,
+  "stars": 39346,
+  "forks": 6394,
+  "openIssues": 62,
   "createdAt": "2026-04-01T09:52:20Z",
-  "updatedAt": "2026-09-23T05:50:23Z",
-  "pushedAt": "2026-09-23T05:49:52Z",
+  "updatedAt": "2026-11-30T09:39:56Z",
+  "pushedAt": "2026-11-30T09:40:32Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -34,8 +34,8 @@
     "Model"
   ],
   "source": "github",
-  "trendScore": 98,
+  "trendScore": 92,
   "qualityScore": 98,
   "relevanceScore": 62,
-  "totalScore": 90
+  "totalScore": 88
 }

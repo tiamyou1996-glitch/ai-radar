@@ -1,0 +1,41 @@
+{
+  "slug": "runanywhereai-trnrt",
+  "featuredDate": "2026-11-30",
+  "fullName": "RunanywhereAI/trnrt",
+  "name": "trnrt",
+  "owner": "RunanywhereAI",
+  "repoUrl": "https://github.com/RunanywhereAI/trnrt",
+  "homepage": "https://runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels",
+  "description": "The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.",
+  "language": "Python",
+  "stars": 1661,
+  "forks": 29,
+  "openIssues": 11,
+  "createdAt": "2026-10-30T18:30:04Z",
+  "updatedAt": "2026-11-30T01:00:27Z",
+  "pushedAt": "2026-11-30T09:34:32Z",
+  "topics": [
+    "aws",
+    "glm",
+    "inference",
+    "llm",
+    "llm-serving",
+    "megakernels",
+    "neuron",
+    "nki",
+    "openai-api",
+    "trainium"
+  ],
+  "summaryZh": "The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere. 它更偏底层推理和服务基础设施，适合关注性能、成本和部署效率。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
+  "tags": [
+    "Infra",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 95,
+  "relevanceScore": 62,
+  "totalScore": 89
+}
