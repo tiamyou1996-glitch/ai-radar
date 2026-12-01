@@ -1,19 +1,19 @@
 {
   "slug": "heymrun-heym",
-  "featuredDate": "2026-11-24",
+  "featuredDate": "2026-12-01",
   "fullName": "heymrun/heym",
   "name": "heym",
   "owner": "heymrun",
   "repoUrl": "https://github.com/heymrun/heym",
   "homepage": "https://heym.run",
-  "description": "Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure.",
+  "description": "Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure(k8s - docker)",
   "language": "Python",
-  "stars": 1832,
-  "forks": 138,
+  "stars": 1963,
+  "forks": 139,
   "openIssues": 4,
   "createdAt": "2026-03-28T08:08:49Z",
-  "updatedAt": "2026-11-24T10:49:48Z",
-  "pushedAt": "2026-11-24T10:36:44Z",
+  "updatedAt": "2026-12-01T17:13:28Z",
+  "pushedAt": "2026-12-01T17:02:20Z",
   "topics": [
     "a2a",
     "a2a-mcp",
@@ -36,7 +36,7 @@
     "rag",
     "self-hosted"
   ],
-  "summaryZh": "Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "summaryZh": "Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure(k8s - docker) 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 95,
+  "qualityScore": 96,
   "relevanceScore": 73,
   "totalScore": 89
 }

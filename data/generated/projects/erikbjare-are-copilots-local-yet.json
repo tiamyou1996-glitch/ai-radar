@@ -1,0 +1,39 @@
+{
+  "slug": "erikbjare-are-copilots-local-yet",
+  "featuredDate": "2026-12-01",
+  "fullName": "ErikBjare/are-copilots-local-yet",
+  "name": "are-copilots-local-yet",
+  "owner": "ErikBjare",
+  "repoUrl": "https://github.com/ErikBjare/are-copilots-local-yet",
+  "homepage": null,
+  "description": "Are Copilots Local Yet? The frontier of local LLM Copilots for code completion, project generation, shell assistance, and more. Find tools shaping tomorrow's developer experience, today!",
+  "language": "Python",
+  "stars": 597,
+  "forks": 34,
+  "openIssues": 4,
+  "createdAt": "2023-07-19T09:48:55Z",
+  "updatedAt": "2026-11-25T23:30:15Z",
+  "pushedAt": "2026-12-01T17:12:56Z",
+  "topics": [
+    "copilot",
+    "github-copilot",
+    "llama",
+    "llm",
+    "openai",
+    "starcoder",
+    "wizardcoder"
+  ],
+  "summaryZh": "Are Copilots Local Yet? The frontier of local LLM Copilots for code completion, project generation, shell assistance, and more. Find tools shaping tomorrow's developer experience, today! 它主要面向代码场景，适合做 AI 编程助手、代码生成或自动修复。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做 AI Coding、代码审核、开发提效产品的团队。",
+  "tags": [
+    "Coding",
+    "Image",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 86,
+  "relevanceScore": 65,
+  "totalScore": 84
+}
