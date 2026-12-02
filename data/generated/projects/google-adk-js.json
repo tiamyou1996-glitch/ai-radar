@@ -1,6 +1,6 @@
 {
   "slug": "google-adk-js",
-  "featuredDate": "2026-07-06",
+  "featuredDate": "2026-12-02",
   "fullName": "google/adk-js",
   "name": "adk-js",
   "owner": "google",
@@ -8,12 +8,12 @@
   "homepage": "https://adk.dev",
   "description": "An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
   "language": "TypeScript",
-  "stars": 1269,
-  "forks": 169,
-  "openIssues": 20,
+  "stars": 1508,
+  "forks": 268,
+  "openIssues": 155,
   "createdAt": "2025-08-14T01:57:35Z",
-  "updatedAt": "2026-07-06T05:07:11Z",
-  "pushedAt": "2026-07-06T05:07:48Z",
+  "updatedAt": "2026-12-02T02:17:24Z",
+  "pushedAt": "2026-12-02T22:25:17Z",
   "topics": [
     "agent",
     "agentic",
@@ -42,7 +42,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 93,
+  "qualityScore": 94,
   "relevanceScore": 69,
-  "totalScore": 87
+  "totalScore": 88
 }

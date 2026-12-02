@@ -1,0 +1,38 @@
+{
+  "slug": "healthylaife-mimic-iv-data-pipeline",
+  "featuredDate": "2026-12-02",
+  "fullName": "healthylaife/MIMIC-IV-Data-Pipeline",
+  "name": "MIMIC-IV-Data-Pipeline",
+  "owner": "healthylaife",
+  "repoUrl": "https://github.com/healthylaife/MIMIC-IV-Data-Pipeline",
+  "homepage": null,
+  "description": "A customizable pipeline for multimodal data extraction from MIMIC-IV!",
+  "language": "Jupyter Notebook",
+  "stars": 366,
+  "forks": 118,
+  "openIssues": 1,
+  "createdAt": "2021-08-06T17:16:48Z",
+  "updatedAt": "2026-12-02T06:47:53Z",
+  "pushedAt": "2026-12-02T20:09:19Z",
+  "topics": [
+    "clinical-notes",
+    "electronic-health-records",
+    "medical-imaging",
+    "mimic",
+    "mimic-iv",
+    "multimodal",
+    "tabular-data",
+    "waveforms"
+  ],
+  "summaryZh": "A customizable pipeline for multimodal data extraction from MIMIC-IV! 这是偏视觉和多模态方向的项目，适合关注图像理解与感知交互。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做多模态体验、视觉应用和创作工具的团队。",
+  "tags": [
+    "Vision"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 83,
+  "relevanceScore": 51,
+  "totalScore": 80
+}

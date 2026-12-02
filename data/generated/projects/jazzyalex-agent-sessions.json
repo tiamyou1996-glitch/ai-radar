@@ -1,6 +1,6 @@
 {
   "slug": "jazzyalex-agent-sessions",
-  "featuredDate": "2026-09-11",
+  "featuredDate": "2026-12-02",
   "fullName": "jazzyalex/agent-sessions",
   "name": "agent-sessions",
   "owner": "jazzyalex",
@@ -8,12 +8,12 @@
   "homepage": "https://jazzyalex.github.io/agent-sessions/?campaign=github&ref=about-sidebar",
   "description": "Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent session history across Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, Hermes, OpenClaw, Copilot CLI, and more.",
   "language": "Swift",
-  "stars": 854,
-  "forks": 54,
-  "openIssues": 1,
+  "stars": 960,
+  "forks": 75,
+  "openIssues": 4,
   "createdAt": "2025-09-19T22:15:22Z",
-  "updatedAt": "2026-09-11T05:28:03Z",
-  "pushedAt": "2026-09-11T05:27:59Z",
+  "updatedAt": "2026-12-01T15:42:25Z",
+  "pushedAt": "2026-12-02T22:38:16Z",
   "topics": [
     "agentic-workflow",
     "ai",
@@ -45,7 +45,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 91,
+  "qualityScore": 92,
   "relevanceScore": 62,
   "totalScore": 85
 }

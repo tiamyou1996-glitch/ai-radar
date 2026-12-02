@@ -1,6 +1,6 @@
 {
   "slug": "whitecircle-halo",
-  "featuredDate": "2026-12-01",
+  "featuredDate": "2026-12-02",
   "fullName": "whitecircle/halo",
   "name": "halo",
   "owner": "whitecircle",
@@ -8,12 +8,12 @@
   "homepage": "https://whitecircle.com/halo",
   "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
   "language": "Python",
-  "stars": 1749,
-  "forks": 141,
-  "openIssues": 25,
+  "stars": 2230,
+  "forks": 628,
+  "openIssues": 37,
   "createdAt": "2026-08-26T13:49:24Z",
-  "updatedAt": "2026-12-01T17:14:34Z",
-  "pushedAt": "2026-12-01T16:17:18Z",
+  "updatedAt": "2026-12-02T22:31:16Z",
+  "pushedAt": "2026-12-02T22:04:39Z",
   "topics": [
     "agent",
     "async-rl",
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 95,
+  "qualityScore": 97,
   "relevanceScore": 69,
   "totalScore": 91
 }

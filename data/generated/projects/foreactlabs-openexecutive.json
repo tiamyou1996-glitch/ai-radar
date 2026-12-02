@@ -1,0 +1,42 @@
+{
+  "slug": "foreactlabs-openexecutive",
+  "featuredDate": "2026-12-02",
+  "fullName": "ForeactLabs/OpenExecutive",
+  "name": "OpenExecutive",
+  "owner": "ForeactLabs",
+  "repoUrl": "https://github.com/ForeactLabs/OpenExecutive",
+  "homepage": "https://openexecutive.ai",
+  "description": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).",
+  "language": "Python",
+  "stars": 5858,
+  "forks": 640,
+  "openIssues": 9,
+  "createdAt": "2026-06-11T21:41:54Z",
+  "updatedAt": "2026-12-02T20:24:11Z",
+  "pushedAt": "2026-12-02T22:38:36Z",
+  "topics": [
+    "ai",
+    "anthropic",
+    "claude",
+    "fastapi",
+    "llm",
+    "multi-agent",
+    "nextjs",
+    "python",
+    "rag",
+    "typescript"
+  ],
+  "summaryZh": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js). 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "RAG",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 98,
+  "relevanceScore": 73,
+  "totalScore": 93
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "a2ui-project-a2ui",
+  "featuredDate": "2026-12-02",
+  "fullName": "a2ui-project/a2ui",
+  "name": "a2ui",
+  "owner": "a2ui-project",
+  "repoUrl": "https://github.com/a2ui-project/a2ui",
+  "homepage": "https://a2ui.org/",
+  "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+  "language": "TypeScript",
+  "stars": 19215,
+  "forks": 1532,
+  "openIssues": 524,
+  "createdAt": "2025-09-24T23:14:02Z",
+  "updatedAt": "2026-12-02T22:38:47Z",
+  "pushedAt": "2026-12-02T22:29:16Z",
+  "topics": [
+    "a2a",
+    "a2ui",
+    "agent",
+    "angular",
+    "flutter",
+    "generative-ui",
+    "jetpack-compose",
+    "lit",
+    "llm",
+    "mcp",
+    "react",
+    "swiftui"
+  ],
+  "summaryZh": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 62,
+  "totalScore": 88
+}
