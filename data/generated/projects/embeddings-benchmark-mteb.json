@@ -1,6 +1,6 @@
 {
   "slug": "embeddings-benchmark-mteb",
-  "featuredDate": "2026-12-02",
+  "featuredDate": "2026-12-04",
   "fullName": "embeddings-benchmark/mteb",
   "name": "mteb",
   "owner": "embeddings-benchmark",
@@ -9,11 +9,11 @@
   "description": "MTEB: State-of-the-art evaluation of embeddings across languages and modalities",
   "language": "Python",
   "stars": 3528,
-  "forks": 809,
+  "forks": 812,
   "openIssues": 361,
   "createdAt": "2022-04-05T08:25:47Z",
   "updatedAt": "2026-12-02T08:55:22Z",
-  "pushedAt": "2026-12-02T22:21:13Z",
+  "pushedAt": "2026-12-04T00:08:50Z",
   "topics": [
     "benchmark",
     "bitext-mining",

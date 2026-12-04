@@ -1,0 +1,42 @@
+{
+  "slug": "gml-mmgroup-adcraft",
+  "featuredDate": "2026-12-04",
+  "fullName": "GML-MMGroup/AdCraft",
+  "name": "AdCraft",
+  "owner": "GML-MMGroup",
+  "repoUrl": "https://github.com/GML-MMGroup/AdCraft",
+  "homepage": null,
+  "description": "AdCraft — 首个面向营销广告的 Agentic 视频制作平台。无限画布 · 拉片复刻 · 全流程自动化，从创意到成片一站直达。AdCraft — The first agentic video production platform for marketing and advertising. Infinite canvas · shot-by-shot replication · fully automated, from idea to final cut.",
+  "language": "Python",
+  "stars": 1014,
+  "forks": 122,
+  "openIssues": 13,
+  "createdAt": "2026-07-02T08:51:31Z",
+  "updatedAt": "2026-12-03T22:09:36Z",
+  "pushedAt": "2026-12-04T01:45:02Z",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "canvas",
+    "open-source",
+    "openai",
+    "openmontage",
+    "seeddance",
+    "video-generation",
+    "video-production",
+    "workflow"
+  ],
+  "summaryZh": "AdCraft — 首个面向营销广告的 Agentic 视频制作平台。无限画布 · 拉片复刻 · 全流程自动化，从创意到成片一站直达。AdCraft — The first agentic video production platform for marketing and advertising. Infinite canvas · shot-by-shot replication · fully automated, from idea to final cut. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Video",
+    "Image"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 89,
+  "relevanceScore": 69,
+  "totalScore": 88
+}
