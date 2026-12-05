@@ -1,6 +1,6 @@
 {
   "slug": "chaw1-datakeel",
-  "featuredDate": "2026-11-29",
+  "featuredDate": "2026-12-05",
   "fullName": "chaw1/datakeel",
   "name": "datakeel",
   "owner": "chaw1",
@@ -8,12 +8,12 @@
   "homepage": "https://datakeel.jiawis.com/",
   "description": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
   "language": "Python",
-  "stars": 405,
-  "forks": 8,
+  "stars": 524,
+  "forks": 18,
   "openIssues": 0,
   "createdAt": "2026-10-23T14:30:06Z",
-  "updatedAt": "2026-11-29T07:54:18Z",
-  "pushedAt": "2026-11-29T04:42:32Z",
+  "updatedAt": "2026-12-05T08:20:13Z",
+  "pushedAt": "2026-12-05T07:31:01Z",
   "topics": [
     "ai-datasets",
     "data-catalog",
@@ -45,7 +45,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 87,
+  "qualityScore": 88,
   "relevanceScore": 62,
   "totalScore": 86
 }
