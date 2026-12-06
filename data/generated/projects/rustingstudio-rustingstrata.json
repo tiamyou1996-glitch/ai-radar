@@ -1,6 +1,6 @@
 {
   "slug": "rustingstudio-rustingstrata",
-  "featuredDate": "2026-12-01",
+  "featuredDate": "2026-12-06",
   "fullName": "RustingStudio/RustingStrata",
   "name": "RustingStrata",
   "owner": "RustingStudio",
@@ -8,12 +8,12 @@
   "homepage": null,
   "description": "Pure-Rust LLM inference engine for GGUF (Qwen, DeepSeek, GLM, Hy4, Flint). Runs models bigger than your VRAM on CUDA and Vulkan, with MTP drafts and an OpenAI/Anthropic server. 12 GB RTX 3060 vs llama.cpp: Qwen3.6-35B-A3B UD-Q5_K_M 80.5 vs 64.4 tok/s, Flint UD-Q5_K_XL 64.6 vs 48.6. With MTP: 108 tok/s (UD-Q3_K_M), up to 160 (UD-Q2_K_XL).",
   "language": "Rust",
-  "stars": 613,
-  "forks": 76,
-  "openIssues": 32,
+  "stars": 769,
+  "forks": 100,
+  "openIssues": 40,
   "createdAt": "2026-10-10T10:42:11Z",
-  "updatedAt": "2026-12-01T16:58:25Z",
-  "pushedAt": "2026-12-01T16:40:22Z",
+  "updatedAt": "2026-12-06T08:16:24Z",
+  "pushedAt": "2026-12-06T08:43:00Z",
   "topics": [
     "anthropic-api",
     "cuda",
@@ -41,7 +41,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 86,
+  "qualityScore": 88,
   "relevanceScore": 69,
-  "totalScore": 87
+  "totalScore": 88
 }

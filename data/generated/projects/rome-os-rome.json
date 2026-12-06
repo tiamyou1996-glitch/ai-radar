@@ -1,6 +1,6 @@
 {
   "slug": "rome-os-rome",
-  "featuredDate": "2026-10-20",
+  "featuredDate": "2026-12-06",
   "fullName": "rome-os/rome",
   "name": "rome",
   "owner": "rome-os",
@@ -8,12 +8,12 @@
   "homepage": "https://romeos.cc",
   "description": "A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse.",
   "language": "TypeScript",
-  "stars": 828,
-  "forks": 63,
-  "openIssues": 167,
+  "stars": 1066,
+  "forks": 75,
+  "openIssues": 380,
   "createdAt": "2026-08-23T06:15:15Z",
-  "updatedAt": "2026-10-20T05:53:47Z",
-  "pushedAt": "2026-10-20T05:53:44Z",
+  "updatedAt": "2026-12-06T07:29:53Z",
+  "pushedAt": "2026-12-06T08:44:05Z",
   "topics": [
     "agent",
     "agent-os",
@@ -39,7 +39,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 91,
+  "qualityScore": 92,
   "relevanceScore": 69,
   "totalScore": 89
 }

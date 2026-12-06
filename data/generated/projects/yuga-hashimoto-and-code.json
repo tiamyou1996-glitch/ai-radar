@@ -1,0 +1,42 @@
+{
+  "slug": "yuga-hashimoto-and-code",
+  "featuredDate": "2026-12-06",
+  "fullName": "yuga-hashimoto/and-code",
+  "name": "and-code",
+  "owner": "yuga-hashimoto",
+  "repoUrl": "https://github.com/yuga-hashimoto/and-code",
+  "homepage": "https://yuga-hashimoto.github.io/and-code/",
+  "description": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
+  "language": "Kotlin",
+  "stars": 442,
+  "forks": 47,
+  "openIssues": 12,
+  "createdAt": "2026-07-19T02:05:04Z",
+  "updatedAt": "2026-12-06T08:44:13Z",
+  "pushedAt": "2026-12-06T08:17:40Z",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "android",
+    "claude-code",
+    "coding-agent",
+    "coding-assistant",
+    "jetpack-compose",
+    "kotlin",
+    "on-device",
+    "opencode",
+    "proot"
+  ],
+  "summaryZh": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 87,
+  "relevanceScore": 62,
+  "totalScore": 86
+}
