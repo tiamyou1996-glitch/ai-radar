@@ -1,0 +1,36 @@
+{
+  "slug": "gomate-community-trustrag",
+  "featuredDate": "2026-12-07",
+  "fullName": "gomate-community/TrustRAG",
+  "name": "TrustRAG",
+  "owner": "gomate-community",
+  "repoUrl": "https://github.com/gomate-community/TrustRAG",
+  "homepage": "https://gomate-community.github.io/TrustRAG",
+  "description": "TrustRAG：The RAG Framework within Reliable input,Trusted output",
+  "language": "Python",
+  "stars": 1286,
+  "forks": 140,
+  "openIssues": 8,
+  "createdAt": "2024-02-04T08:51:12Z",
+  "updatedAt": "2026-12-06T00:06:53Z",
+  "pushedAt": "2026-12-07T09:33:07Z",
+  "topics": [
+    "deep-research",
+    "deep-search",
+    "rag",
+    "retrieval-augmented-generation"
+  ],
+  "summaryZh": "TrustRAG：The RAG Framework within Reliable input,Trusted output 它更偏数据接入和知识增强，适合做企业检索、问答和私有数据助手。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做知识库问答、企业搜索和私有数据助手的产品团队。",
+  "tags": [
+    "RAG",
+    "Image",
+    "Research"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 93,
+  "relevanceScore": 69,
+  "totalScore": 87
+}

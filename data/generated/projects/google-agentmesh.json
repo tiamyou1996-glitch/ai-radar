@@ -1,6 +1,6 @@
 {
   "slug": "google-agentmesh",
-  "featuredDate": "2026-10-19",
+  "featuredDate": "2026-12-07",
   "fullName": "google/agentmesh",
   "name": "agentmesh",
   "owner": "google",
@@ -8,12 +8,12 @@
   "homepage": "https://google.github.io/agentmesh/",
   "description": "Agent Mesh",
   "language": "Go",
-  "stars": 1116,
-  "forks": 184,
-  "openIssues": 24,
+  "stars": 1896,
+  "forks": 261,
+  "openIssues": 44,
   "createdAt": "2026-04-21T15:15:58Z",
-  "updatedAt": "2026-10-19T05:24:07Z",
-  "pushedAt": "2026-10-19T05:24:01Z",
+  "updatedAt": "2026-12-07T09:39:04Z",
+  "pushedAt": "2026-12-07T09:14:06Z",
   "topics": [
     "a2a",
     "a2a-protocol",
@@ -36,7 +36,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 93,
+  "qualityScore": 96,
   "relevanceScore": 66,
-  "totalScore": 87
+  "totalScore": 88
 }

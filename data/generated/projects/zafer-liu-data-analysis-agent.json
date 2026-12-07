@@ -1,19 +1,19 @@
 {
   "slug": "zafer-liu-data-analysis-agent",
-  "featuredDate": "2026-06-23",
+  "featuredDate": "2026-12-07",
   "fullName": "Zafer-Liu/Data-Analysis-Agent",
   "name": "Data-Analysis-Agent",
   "owner": "Zafer-Liu",
   "repoUrl": "https://github.com/Zafer-Liu/Data-Analysis-Agent",
-  "homepage": null,
-  "description": "面向商业分析师的智能数据分析体。Intelligent Data Analysis Agent for Business Analysts.",
-  "language": "Python",
-  "stars": 1827,
-  "forks": 155,
-  "openIssues": 1,
+  "homepage": "sage-agent.online",
+  "description": "🚀你的私人数据分析助手。通过对话式交互，自动生成可视化报表与商业洞察，让数据决策变得像聊天一样简单。  🚀 Your personal data analysis assistant. Say goodbye to complex SQL and Excel formulas.  An LLM-powered data analysis agent. Chat with your data to instantly generate visualizations and business insights. Making data-driven decisions has never been easier.",
+  "language": "JavaScript",
+  "stars": 2625,
+  "forks": 233,
+  "openIssues": 3,
   "createdAt": "2026-04-21T06:04:19Z",
-  "updatedAt": "2026-06-23T04:57:42Z",
-  "pushedAt": "2026-06-23T04:57:38Z",
+  "updatedAt": "2026-12-07T09:43:31Z",
+  "pushedAt": "2026-12-07T09:40:17Z",
   "topics": [
     "agent",
     "ai",
@@ -22,15 +22,16 @@
     "charts",
     "datavisualization"
   ],
-  "summaryZh": "面向商业分析师的智能数据分析体。Intelligent Data Analysis Agent for Business Analysts. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "summaryZh": "🚀你的私人数据分析助手。通过对话式交互，自动生成可视化报表与商业洞察，让数据决策变得像聊天一样简单。  🚀 Your personal data analysis assistant. Say goodbye to complex SQL and Excel formulas.  An LLM-powered data analysis agent. Chat with your data to instantly generate visualizations and business insights. Making data-driven decisions has never been easier. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
-    "Agent"
+    "Agent",
+    "Model"
   ],
   "source": "github",
-  "trendScore": 98,
-  "qualityScore": 92,
-  "relevanceScore": 55,
-  "totalScore": 86
+  "trendScore": 92,
+  "qualityScore": 97,
+  "relevanceScore": 62,
+  "totalScore": 87
 }
