@@ -1,0 +1,43 @@
+{
+  "slug": "nousresearch-hermes-official-plugins",
+  "featuredDate": "2026-12-08",
+  "fullName": "NousResearch/hermes-official-plugins",
+  "name": "hermes-official-plugins",
+  "owner": "NousResearch",
+  "repoUrl": "https://github.com/NousResearch/hermes-official-plugins",
+  "homepage": "https://hermes-agent.nousresearch.com/docs/plugins",
+  "description": "☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog.",
+  "language": "Python",
+  "stars": 892,
+  "forks": 253,
+  "openIssues": 63,
+  "createdAt": "2026-10-10T20:51:25Z",
+  "updatedAt": "2026-12-08T07:36:52Z",
+  "pushedAt": "2026-12-08T11:46:28Z",
+  "topics": [
+    "agent-plugins",
+    "ai-agents",
+    "claude",
+    "hermes",
+    "hermes-agent",
+    "home-assistant",
+    "llm",
+    "model-provider",
+    "nous-research",
+    "plugins",
+    "spotify"
+  ],
+  "summaryZh": "☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Model",
+    "Research"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 91,
+  "relevanceScore": 69,
+  "totalScore": 89
+}

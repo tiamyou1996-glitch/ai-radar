@@ -1,6 +1,6 @@
 {
   "slug": "epam-ai-dial-core",
-  "featuredDate": "2026-09-24",
+  "featuredDate": "2026-12-08",
   "fullName": "epam/ai-dial-core",
   "name": "ai-dial-core",
   "owner": "epam",
@@ -8,12 +8,12 @@
   "homepage": "https://dialx.ai",
   "description": "The main component of AI DIAL, which provides unified API to different chat completion and embedding models, assistants, and applications",
   "language": "Java",
-  "stars": 658,
-  "forks": 41,
-  "openIssues": 126,
+  "stars": 663,
+  "forks": 48,
+  "openIssues": 171,
   "createdAt": "2023-09-07T09:10:27Z",
-  "updatedAt": "2026-09-24T06:03:42Z",
-  "pushedAt": "2026-09-24T06:03:39Z",
+  "updatedAt": "2026-12-02T14:05:59Z",
+  "pushedAt": "2026-12-08T11:48:32Z",
   "topics": [
     "ai-dial",
     "llm"

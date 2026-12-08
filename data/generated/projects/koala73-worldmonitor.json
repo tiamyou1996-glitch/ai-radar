@@ -1,19 +1,19 @@
 {
   "slug": "koala73-worldmonitor",
-  "featuredDate": "2026-11-29",
+  "featuredDate": "2026-12-08",
   "fullName": "koala73/worldmonitor",
   "name": "worldmonitor",
   "owner": "koala73",
   "repoUrl": "https://github.com/koala73/worldmonitor",
-  "homepage": "https://worldmonitor.app",
-  "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+  "homepage": "https://www.worldmonitor.app",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
   "language": "TypeScript",
-  "stars": 91302,
-  "forks": 14199,
-  "openIssues": 319,
+  "stars": 91652,
+  "forks": 14318,
+  "openIssues": 385,
   "createdAt": "2026-01-08T17:26:06Z",
-  "updatedAt": "2026-11-29T08:19:34Z",
-  "pushedAt": "2026-11-29T08:36:37Z",
+  "updatedAt": "2026-12-08T11:37:03Z",
+  "pushedAt": "2026-12-08T11:48:50Z",
   "topics": [
     "agent",
     "ai",
@@ -29,16 +29,15 @@
     "palantir",
     "situation"
   ],
-  "summaryZh": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "summaryZh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
-  "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
-    "Agent",
-    "Infra"
+    "Agent"
   ],
   "source": "github",
   "trendScore": 92,
   "qualityScore": 98,
-  "relevanceScore": 66,
-  "totalScore": 88
+  "relevanceScore": 55,
+  "totalScore": 86
 }
