@@ -1,19 +1,19 @@
 {
   "slug": "labsai-eddi",
-  "featuredDate": "2026-12-06",
+  "featuredDate": "2026-12-09",
   "fullName": "labsai/EDDI",
   "name": "EDDI",
   "owner": "labsai",
   "repoUrl": "https://github.com/labsai/EDDI",
   "homepage": "https://eddi.technology",
-  "description": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
+  "description": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
   "language": "Java",
-  "stars": 393,
-  "forks": 132,
-  "openIssues": 111,
+  "stars": 400,
+  "forks": 133,
+  "openIssues": 98,
   "createdAt": "2016-10-13T13:29:22Z",
-  "updatedAt": "2026-12-03T08:36:51Z",
-  "pushedAt": "2026-12-06T08:39:55Z",
+  "updatedAt": "2026-12-09T12:31:33Z",
+  "pushedAt": "2026-12-09T12:22:58Z",
   "topics": [
     "a2a",
     "ai-agents",
@@ -34,13 +34,13 @@
     "quarkus",
     "rag"
   ],
-  "summaryZh": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "summaryZh": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
     "Agent",
     "RAG",
-    "Model"
+    "Coding"
   ],
   "source": "github",
   "trendScore": 92,

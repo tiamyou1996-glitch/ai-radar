@@ -1,6 +1,6 @@
 {
   "slug": "incarnamind-incarnamind",
-  "featuredDate": "2026-12-05",
+  "featuredDate": "2026-12-09",
   "fullName": "IncarnaMind/IncarnaMind",
   "name": "IncarnaMind",
   "owner": "IncarnaMind",
@@ -9,11 +9,11 @@
   "description": "The artifact layer for any agent: what your AI writes, checked against your files. A free, open-source desktop app for macOS, Windows and Linux. Connect Claude Code or another agent, or use your ChatGPT plan, your own key or a local model. Your files in one Library, sorted and searchable, with your meetings.",
   "language": "TypeScript",
   "stars": 862,
-  "forks": 62,
-  "openIssues": 193,
+  "forks": 63,
+  "openIssues": 213,
   "createdAt": "2023-08-25T14:13:15Z",
   "updatedAt": "2026-12-05T03:26:48Z",
-  "pushedAt": "2026-12-05T08:53:10Z",
+  "pushedAt": "2026-12-09T12:37:26Z",
   "topics": [
     "ai-agents",
     "ai-assistant",

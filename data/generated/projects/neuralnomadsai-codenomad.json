@@ -1,6 +1,6 @@
 {
   "slug": "neuralnomadsai-codenomad",
-  "featuredDate": "2026-12-07",
+  "featuredDate": "2026-12-09",
   "fullName": "NeuralNomadsAI/CodeNomad",
   "name": "CodeNomad",
   "owner": "NeuralNomadsAI",
@@ -9,11 +9,11 @@
   "description": "CodeNomad: The command center that puts AI coding on steroids.",
   "language": "Rust",
   "stars": 2686,
-  "forks": 182,
-  "openIssues": 16,
+  "forks": 181,
+  "openIssues": 12,
   "createdAt": "2025-11-01T23:29:24Z",
-  "updatedAt": "2026-12-07T08:38:51Z",
-  "pushedAt": "2026-12-07T09:42:45Z",
+  "updatedAt": "2026-12-09T10:15:11Z",
+  "pushedAt": "2026-12-09T12:17:41Z",
   "topics": [
     "agentic-coding",
     "ai",
