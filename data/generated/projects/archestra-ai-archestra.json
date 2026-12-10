@@ -1,6 +1,6 @@
 {
   "slug": "archestra-ai-archestra",
-  "featuredDate": "2026-12-08",
+  "featuredDate": "2026-12-10",
   "fullName": "archestra-ai/archestra",
   "name": "archestra",
   "owner": "archestra-ai",
@@ -9,11 +9,11 @@
   "description": "Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator",
   "language": "TypeScript",
   "stars": 4477,
-  "forks": 1232,
-  "openIssues": 52,
+  "forks": 1229,
+  "openIssues": 60,
   "createdAt": "2025-07-15T12:07:55Z",
-  "updatedAt": "2026-12-08T08:24:19Z",
-  "pushedAt": "2026-12-08T11:48:25Z",
+  "updatedAt": "2026-12-10T15:11:52Z",
+  "pushedAt": "2026-12-10T15:16:26Z",
   "topics": [
     "a2a",
     "a2a-mcp",

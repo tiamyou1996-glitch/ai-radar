@@ -1,0 +1,39 @@
+{
+  "slug": "homeassistant-ai-ha-mcp",
+  "featuredDate": "2026-12-10",
+  "fullName": "homeassistant-ai/ha-mcp",
+  "name": "ha-mcp",
+  "owner": "homeassistant-ai",
+  "repoUrl": "https://github.com/homeassistant-ai/ha-mcp",
+  "homepage": "https://homeassistant-ai.github.io/ha-mcp/",
+  "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+  "language": "Python",
+  "stars": 8382,
+  "forks": 494,
+  "openIssues": 14,
+  "createdAt": "2025-09-14T13:23:45Z",
+  "updatedAt": "2026-12-10T12:47:02Z",
+  "pushedAt": "2026-12-10T15:13:27Z",
+  "topics": [
+    "ai",
+    "claude",
+    "hacs",
+    "home-assistant",
+    "home-automation",
+    "llm",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "summaryZh": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 62,
+  "totalScore": 88
+}

@@ -1,6 +1,6 @@
 {
   "slug": "beehive-lab-jitllm",
-  "featuredDate": "2026-11-25",
+  "featuredDate": "2026-12-10",
   "fullName": "beehive-lab/jitllm",
   "name": "jitllm",
   "owner": "beehive-lab",
@@ -8,14 +8,15 @@
   "homepage": "https://beehive-lab.github.io/jitllm/",
   "description": "Java Inference Tornado toolkit: High performance LLM inference & serving for the JVM on GPUs",
   "language": "Java",
-  "stars": 303,
-  "forks": 44,
-  "openIssues": 28,
+  "stars": 305,
+  "forks": 45,
+  "openIssues": 46,
   "createdAt": "2025-05-10T20:07:17Z",
-  "updatedAt": "2026-11-25T02:50:23Z",
-  "pushedAt": "2026-11-25T09:42:44Z",
+  "updatedAt": "2026-12-05T00:35:00Z",
+  "pushedAt": "2026-12-10T15:16:53Z",
   "topics": [
     "accelerators",
+    "amd",
     "compilers",
     "deepseek-r1",
     "gguf",
@@ -33,8 +34,7 @@
     "phi-3",
     "qwen2-5",
     "qwen3",
-    "qwen3-8",
-    "tornadovm"
+    "qwen3-8"
   ],
   "summaryZh": "Java Inference Tornado toolkit: High performance LLM inference & serving for the JVM on GPUs 它更偏底层推理和服务基础设施，适合关注性能、成本和部署效率。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",

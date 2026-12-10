@@ -1,19 +1,19 @@
 {
   "slug": "evermind-ai-raven",
-  "featuredDate": "2026-10-27",
+  "featuredDate": "2026-12-10",
   "fullName": "EverMind-AI/Raven",
   "name": "Raven",
   "owner": "EverMind-AI",
   "repoUrl": "https://github.com/EverMind-AI/Raven",
   "homepage": "https://raven.evermind.ai",
-  "description": "The Harness of Harnesses • built for RSI: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
+  "description": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
   "language": "Python",
-  "stars": 5864,
-  "forks": 217,
-  "openIssues": 78,
+  "stars": 6471,
+  "forks": 294,
+  "openIssues": 66,
   "createdAt": "2026-05-21T08:45:07Z",
-  "updatedAt": "2026-10-27T06:11:29Z",
-  "pushedAt": "2026-10-27T06:11:27Z",
+  "updatedAt": "2026-12-10T15:00:42Z",
+  "pushedAt": "2026-12-10T15:12:31Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -32,11 +32,11 @@
     "openhuman",
     "recursive-self-improvement",
     "rsi",
-    "rsi-ai",
     "self-evolving",
-    "self-improving"
+    "self-improving",
+    "super-agent"
   ],
-  "summaryZh": "The Harness of Harnesses • built for RSI: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "summaryZh": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
@@ -45,8 +45,8 @@
     "Model"
   ],
   "source": "github",
-  "trendScore": 98,
+  "trendScore": 92,
   "qualityScore": 98,
   "relevanceScore": 69,
-  "totalScore": 92
+  "totalScore": 89
 }
