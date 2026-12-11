@@ -1,0 +1,43 @@
+{
+  "slug": "oraios-serena",
+  "featuredDate": "2026-12-11",
+  "fullName": "oraios/serena",
+  "name": "serena",
+  "owner": "oraios",
+  "repoUrl": "https://github.com/oraios/serena",
+  "homepage": "https://oraios.github.io/serena",
+  "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+  "language": "Python",
+  "stars": 32128,
+  "forks": 2214,
+  "openIssues": 178,
+  "createdAt": "2025-03-23T22:35:24Z",
+  "updatedAt": "2026-12-11T16:11:48Z",
+  "pushedAt": "2026-12-11T16:04:54Z",
+  "topics": [
+    "agent",
+    "ai",
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "codex",
+    "ide",
+    "jetbrains",
+    "language-server",
+    "mcp-server",
+    "programming"
+  ],
+  "summaryZh": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "RAG",
+    "Coding"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 73,
+  "totalScore": 90
+}
