@@ -1,0 +1,40 @@
+{
+  "slug": "nvidia-megatron-lm",
+  "featuredDate": "2026-12-12",
+  "fullName": "NVIDIA/Megatron-LM",
+  "name": "Megatron-LM",
+  "owner": "NVIDIA",
+  "repoUrl": "https://github.com/NVIDIA/Megatron-LM",
+  "homepage": "https://docs.nvidia.com/megatron/quickstart",
+  "description": "Framework for distributed pre-training and post-training of generative AI models.",
+  "language": "Python",
+  "stars": 18698,
+  "forks": 4869,
+  "openIssues": 2393,
+  "createdAt": "2019-03-21T16:15:52Z",
+  "updatedAt": "2026-12-12T15:20:07Z",
+  "pushedAt": "2026-12-12T15:09:56Z",
+  "topics": [
+    "distributed-training",
+    "generative-ai",
+    "large-language-models",
+    "mixture-of-experts",
+    "model-parallelism",
+    "multimodal",
+    "reinforcement-learning",
+    "transformers",
+    "vision-language-model"
+  ],
+  "summaryZh": "Framework for distributed pre-training and post-training of generative AI models. 这是偏视觉和多模态方向的项目，适合关注图像理解与感知交互。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做多模态体验、视觉应用和创作工具的团队。",
+  "tags": [
+    "Vision",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 58,
+  "totalScore": 87
+}

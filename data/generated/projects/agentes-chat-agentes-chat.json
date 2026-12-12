@@ -1,6 +1,6 @@
 {
   "slug": "agentes-chat-agentes-chat",
-  "featuredDate": "2026-12-04",
+  "featuredDate": "2026-12-12",
   "fullName": "agentes-chat/agentes-chat",
   "name": "agentes-chat",
   "owner": "agentes-chat",
@@ -8,12 +8,12 @@
   "homepage": "https://agentes.chat",
   "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
   "language": "TypeScript",
-  "stars": 2189,
-  "forks": 458,
-  "openIssues": 567,
+  "stars": 2305,
+  "forks": 495,
+  "openIssues": 681,
   "createdAt": "2026-11-09T00:50:28Z",
-  "updatedAt": "2026-12-04T01:55:12Z",
-  "pushedAt": "2026-12-04T01:53:45Z",
+  "updatedAt": "2026-12-12T15:25:32Z",
+  "pushedAt": "2026-12-12T15:30:25Z",
   "topics": [
     "agentic-ai",
     "ai-agents",
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 96,
+  "qualityScore": 97,
   "relevanceScore": 69,
   "totalScore": 91
 }

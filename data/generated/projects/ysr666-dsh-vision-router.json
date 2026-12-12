@@ -1,6 +1,6 @@
 {
   "slug": "ysr666-dsh-vision-router",
-  "featuredDate": "2026-12-11",
+  "featuredDate": "2026-12-12",
   "fullName": "ysr666/dsh-vision-router",
   "name": "dsh-vision-router",
   "owner": "ysr666",
@@ -10,10 +10,10 @@
   "language": "JavaScript",
   "stars": 1316,
   "forks": 69,
-  "openIssues": 1,
+  "openIssues": 4,
   "createdAt": "2026-08-13T18:57:47Z",
-  "updatedAt": "2026-12-11T00:50:56Z",
-  "pushedAt": "2026-12-11T16:05:55Z",
+  "updatedAt": "2026-12-12T14:04:45Z",
+  "pushedAt": "2026-12-12T13:44:46Z",
   "topics": [
     "deepseek-harness",
     "dsh",
