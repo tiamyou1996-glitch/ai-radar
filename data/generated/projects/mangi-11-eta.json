@@ -1,0 +1,39 @@
+{
+  "slug": "mangi-11-eta",
+  "featuredDate": "2026-12-13",
+  "fullName": "Mangi-11/Eta",
+  "name": "Eta",
+  "owner": "Mangi-11",
+  "repoUrl": "https://github.com/Mangi-11/Eta",
+  "homepage": null,
+  "description": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据",
+  "language": "Kotlin",
+  "stars": 3575,
+  "forks": 430,
+  "openIssues": 129,
+  "createdAt": "2026-03-26T16:07:24Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
+  "pushedAt": "2026-12-13T14:15:15Z",
+  "topics": [
+    "agent",
+    "android-ai-assistant",
+    "circle-to-search",
+    "coloros",
+    "gemini",
+    "hyperos",
+    "lsposed-module",
+    "oneplus",
+    "xiaomi"
+  ],
+  "summaryZh": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 96,
+  "relevanceScore": 55,
+  "totalScore": 85
+}

@@ -1,6 +1,6 @@
 {
   "slug": "smg-project-smg",
-  "featuredDate": "2026-12-01",
+  "featuredDate": "2026-12-13",
   "fullName": "smg-project/smg",
   "name": "smg",
   "owner": "smg-project",
@@ -8,12 +8,12 @@
   "homepage": "https://lightseek.org/smg",
   "description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings, WASM plugins, MCP, and multi-tenant auth.",
   "language": "Rust",
-  "stars": 754,
-  "forks": 235,
-  "openIssues": 232,
+  "stars": 772,
+  "forks": 248,
+  "openIssues": 632,
   "createdAt": "2025-11-22T05:17:14Z",
-  "updatedAt": "2026-12-01T01:42:55Z",
-  "pushedAt": "2026-12-01T17:14:12Z",
+  "updatedAt": "2026-12-13T14:18:58Z",
+  "pushedAt": "2026-12-13T14:18:23Z",
   "topics": [
     "anthropic",
     "anthropic-api",
@@ -43,7 +43,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 90,
+  "qualityScore": 91,
   "relevanceScore": 73,
   "totalScore": 87
 }
