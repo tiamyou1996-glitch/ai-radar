@@ -1,0 +1,36 @@
+{
+  "slug": "openvinotoolkit-openvino-notebooks",
+  "featuredDate": "2026-12-14",
+  "fullName": "openvinotoolkit/openvino_notebooks",
+  "name": "openvino_notebooks",
+  "owner": "openvinotoolkit",
+  "repoUrl": "https://github.com/openvinotoolkit/openvino_notebooks",
+  "homepage": "https://openvinotoolkit.github.io/openvino_notebooks/",
+  "description": "📚 Jupyter notebook tutorials for OpenVINO™",
+  "language": "Jupyter Notebook",
+  "stars": 3266,
+  "forks": 1079,
+  "openIssues": 101,
+  "createdAt": "2021-03-11T09:01:13Z",
+  "updatedAt": "2026-12-14T15:30:30Z",
+  "pushedAt": "2026-12-14T15:26:08Z",
+  "topics": [
+    "computer-vision",
+    "deep-learning",
+    "inference",
+    "machine-learning",
+    "openvino"
+  ],
+  "summaryZh": "📚 Jupyter notebook tutorials for OpenVINO™ 这是偏视觉和多模态方向的项目，适合关注图像理解与感知交互。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
+  "tags": [
+    "Vision",
+    "Infra"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 62,
+  "totalScore": 88
+}

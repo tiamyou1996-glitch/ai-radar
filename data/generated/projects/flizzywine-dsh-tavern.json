@@ -1,0 +1,36 @@
+{
+  "slug": "flizzywine-dsh-tavern",
+  "featuredDate": "2026-12-14",
+  "fullName": "flizzywine/dsh-tavern",
+  "name": "dsh-tavern",
+  "owner": "flizzywine",
+  "repoUrl": "https://github.com/flizzywine/dsh-tavern",
+  "homepage": "https://flizzywine.github.io/dsh-tavern/",
+  "description": "基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.",
+  "language": "JavaScript",
+  "stars": 1994,
+  "forks": 147,
+  "openIssues": 3,
+  "createdAt": "2026-08-16T13:07:23Z",
+  "updatedAt": "2026-12-14T13:32:49Z",
+  "pushedAt": "2026-12-14T15:30:13Z",
+  "topics": [
+    "agent",
+    "dsh-plugin",
+    "game",
+    "role-play",
+    "sillytavern"
+  ],
+  "summaryZh": "基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 96,
+  "relevanceScore": 62,
+  "totalScore": 89
+}

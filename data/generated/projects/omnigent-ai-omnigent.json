@@ -1,6 +1,6 @@
 {
   "slug": "omnigent-ai-omnigent",
-  "featuredDate": "2026-11-06",
+  "featuredDate": "2026-12-14",
   "fullName": "omnigent-ai/omnigent",
   "name": "omnigent",
   "owner": "omnigent-ai",
@@ -8,12 +8,12 @@
   "homepage": "https://omnigent.ai",
   "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
   "language": "Python",
-  "stars": 11252,
-  "forks": 1855,
-  "openIssues": 2283,
+  "stars": 11801,
+  "forks": 2010,
+  "openIssues": 2776,
   "createdAt": "2026-06-11T12:18:13Z",
-  "updatedAt": "2026-11-06T07:51:51Z",
-  "pushedAt": "2026-11-06T07:51:46Z",
+  "updatedAt": "2026-12-14T15:26:43Z",
+  "pushedAt": "2026-12-14T15:29:26Z",
   "topics": [
     "agent-framework",
     "agent-governance",
@@ -41,8 +41,8 @@
     "Model"
   ],
   "source": "github",
-  "trendScore": 98,
+  "trendScore": 92,
   "qualityScore": 98,
   "relevanceScore": 69,
-  "totalScore": 92
+  "totalScore": 89
 }

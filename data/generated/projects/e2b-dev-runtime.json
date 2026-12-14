@@ -1,6 +1,6 @@
 {
   "slug": "e2b-dev-runtime",
-  "featuredDate": "2026-10-17",
+  "featuredDate": "2026-12-14",
   "fullName": "e2b-dev/runtime",
   "name": "runtime",
   "owner": "e2b-dev",
@@ -8,12 +8,12 @@
   "homepage": "https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=runtime",
   "description": "The runtime behind every E2B stack: Cloud, Enterprise, and your own machine.",
   "language": "Go",
-  "stars": 1736,
-  "forks": 477,
-  "openIssues": 195,
+  "stars": 1947,
+  "forks": 541,
+  "openIssues": 129,
   "createdAt": "2023-08-10T17:37:55Z",
-  "updatedAt": "2026-10-17T05:28:35Z",
-  "pushedAt": "2026-10-17T05:28:28Z",
+  "updatedAt": "2026-12-14T12:30:30Z",
+  "pushedAt": "2026-12-14T15:27:38Z",
   "topics": [
     "ai-agents",
     "code-interpreter",
@@ -44,7 +44,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 95,
+  "qualityScore": 96,
   "relevanceScore": 73,
   "totalScore": 89
 }

@@ -1,6 +1,6 @@
 {
   "slug": "internlm-xtuner",
-  "featuredDate": "2026-11-06",
+  "featuredDate": "2026-12-14",
   "fullName": "InternLM/xtuner",
   "name": "xtuner",
   "owner": "InternLM",
@@ -9,11 +9,11 @@
   "description": "A Next-Generation Training Engine Built for Ultra-Large MoE Models",
   "language": "Python",
   "stars": 5223,
-  "forks": 465,
-  "openIssues": 397,
+  "forks": 467,
+  "openIssues": 447,
   "createdAt": "2023-07-11T03:18:13Z",
-  "updatedAt": "2026-11-06T07:47:19Z",
-  "pushedAt": "2026-11-06T07:47:13Z",
+  "updatedAt": "2026-12-13T07:52:37Z",
+  "pushedAt": "2026-12-14T14:09:34Z",
   "topics": [
     "agent",
     "deepseek-v3",
