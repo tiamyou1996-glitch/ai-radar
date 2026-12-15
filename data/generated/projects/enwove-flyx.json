@@ -1,6 +1,6 @@
 {
   "slug": "enwove-flyx",
-  "featuredDate": "2026-12-13",
+  "featuredDate": "2026-12-15",
   "fullName": "enwove/flyx",
   "name": "flyx",
   "owner": "enwove",
@@ -8,12 +8,12 @@
   "homepage": "https://enwove.ai/product/flyx",
   "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
   "language": "C++",
-  "stars": 314,
-  "forks": 41,
+  "stars": 333,
+  "forks": 46,
   "openIssues": 16,
   "createdAt": "2026-11-23T08:48:17Z",
-  "updatedAt": "2026-12-13T13:55:04Z",
-  "pushedAt": "2026-12-13T14:10:17Z",
+  "updatedAt": "2026-12-15T18:10:58Z",
+  "pushedAt": "2026-12-15T19:43:59Z",
   "topics": [
     "anthropic-api",
     "cpp",
@@ -36,7 +36,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 85,
+  "qualityScore": 86,
   "relevanceScore": 69,
   "totalScore": 87
 }

@@ -1,6 +1,6 @@
 {
   "slug": "juggler-ai-juggler",
-  "featuredDate": "2026-10-29",
+  "featuredDate": "2026-12-15",
   "fullName": "juggler-ai/juggler",
   "name": "juggler",
   "owner": "juggler-ai",
@@ -8,12 +8,12 @@
   "homepage": "https://juggler.studio",
   "description": "The Juggler Code Agent",
   "language": "JavaScript",
-  "stars": 812,
-  "forks": 55,
-  "openIssues": 10,
+  "stars": 968,
+  "forks": 63,
+  "openIssues": 11,
   "createdAt": "2026-06-19T08:33:59Z",
-  "updatedAt": "2026-10-29T06:56:55Z",
-  "pushedAt": "2026-10-29T06:56:48Z",
+  "updatedAt": "2026-12-15T16:47:23Z",
+  "pushedAt": "2026-12-15T20:04:11Z",
   "topics": [
     "agent",
     "agentic-ai",
@@ -30,7 +30,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 91,
+  "qualityScore": 92,
   "relevanceScore": 62,
   "totalScore": 88
 }

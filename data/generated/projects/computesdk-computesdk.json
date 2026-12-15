@@ -1,0 +1,43 @@
+{
+  "slug": "computesdk-computesdk",
+  "featuredDate": "2026-12-15",
+  "fullName": "computesdk/computesdk",
+  "name": "computesdk",
+  "owner": "computesdk",
+  "repoUrl": "https://github.com/computesdk/computesdk",
+  "homepage": "https://www.computesdk.com",
+  "description": "A CI/CD & sandbox router powered by our free and open-source SDK.",
+  "language": "TypeScript",
+  "stars": 313,
+  "forks": 189,
+  "openIssues": 83,
+  "createdAt": "2025-07-08T19:07:12Z",
+  "updatedAt": "2026-12-15T17:23:13Z",
+  "pushedAt": "2026-12-15T20:10:05Z",
+  "topics": [
+    "agent",
+    "ai",
+    "ai-runtime",
+    "ai-sandboxes",
+    "code-execution",
+    "development",
+    "javascript",
+    "python",
+    "react",
+    "sandbox",
+    "typescript"
+  ],
+  "summaryZh": "A CI/CD & sandbox router powered by our free and open-source SDK. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
+  "tags": [
+    "Agent",
+    "Coding",
+    "Infra"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 85,
+  "relevanceScore": 73,
+  "totalScore": 85
+}
