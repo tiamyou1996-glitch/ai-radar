@@ -1,6 +1,6 @@
 {
   "slug": "muvon-octomind",
-  "featuredDate": "2026-11-08",
+  "featuredDate": "2026-12-16",
   "fullName": "Muvon/octomind",
   "name": "octomind",
   "owner": "Muvon",
@@ -8,12 +8,12 @@
   "homepage": "https://octomind.run",
   "description": "Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in terminal, CI, or as a daemon.",
   "language": "Rust",
-  "stars": 608,
-  "forks": 74,
-  "openIssues": 19,
+  "stars": 670,
+  "forks": 101,
+  "openIssues": 9,
   "createdAt": "2025-06-01T11:09:23Z",
-  "updatedAt": "2026-11-08T06:47:35Z",
-  "pushedAt": "2026-11-08T07:04:10Z",
+  "updatedAt": "2026-12-16T10:11:51Z",
+  "pushedAt": "2026-12-16T11:54:56Z",
   "topics": [
     "agent-client-protocol",
     "agentic-ai",
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 89,
+  "qualityScore": 90,
   "relevanceScore": 73,
   "totalScore": 87
 }

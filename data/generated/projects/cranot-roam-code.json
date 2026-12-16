@@ -1,6 +1,6 @@
 {
   "slug": "cranot-roam-code",
-  "featuredDate": "2026-12-06",
+  "featuredDate": "2026-12-16",
   "fullName": "Cranot/roam-code",
   "name": "roam-code",
   "owner": "Cranot",
@@ -8,12 +8,12 @@
   "homepage": "https://roam-code.com/",
   "description": "Local codebase intelligence CLI + MCP server for AI coding agents: SQLite code graph, 28 languages, 288 commands, 259 MCP tools, change-safety gates, audit evidence, zero API keys.",
   "language": "Python",
-  "stars": 517,
+  "stars": 518,
   "forks": 50,
   "openIssues": 12,
   "createdAt": "2026-02-09T10:11:37Z",
-  "updatedAt": "2026-11-28T17:33:06Z",
-  "pushedAt": "2026-12-06T07:55:20Z",
+  "updatedAt": "2026-12-09T02:41:50Z",
+  "pushedAt": "2026-12-16T11:56:31Z",
   "topics": [
     "ai-agents",
     "ai-coding",

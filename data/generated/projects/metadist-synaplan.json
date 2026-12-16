@@ -1,19 +1,19 @@
 {
   "slug": "metadist-synaplan",
-  "featuredDate": "2026-11-23",
+  "featuredDate": "2026-12-16",
   "fullName": "metadist/synaplan",
   "name": "synaplan",
   "owner": "metadist",
   "repoUrl": "https://github.com/metadist/synaplan",
   "homepage": "https://www.synaplan.com",
-  "description": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
+  "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
   "language": "PHP",
-  "stars": 1137,
-  "forks": 126,
-  "openIssues": 12,
+  "stars": 1440,
+  "forks": 180,
+  "openIssues": 13,
   "createdAt": "2025-03-30T18:33:30Z",
-  "updatedAt": "2026-11-23T07:54:12Z",
-  "pushedAt": "2026-11-23T08:44:44Z",
+  "updatedAt": "2026-12-16T10:12:09Z",
+  "pushedAt": "2026-12-16T12:02:59Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -36,7 +36,7 @@
     "symfony",
     "whatsapp-bot"
   ],
-  "summaryZh": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "summaryZh": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 93,
+  "qualityScore": 94,
   "relevanceScore": 73,
-  "totalScore": 88
+  "totalScore": 89
 }
