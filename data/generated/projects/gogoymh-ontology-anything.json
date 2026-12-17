@@ -1,6 +1,6 @@
 {
   "slug": "gogoymh-ontology-anything",
-  "featuredDate": "2026-12-16",
+  "featuredDate": "2026-12-17",
   "fullName": "gogoymh/ontology-anything",
   "name": "ontology-anything",
   "owner": "gogoymh",
@@ -8,12 +8,12 @@
   "homepage": "https://goyodrive.com/",
   "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
   "language": "Rust",
-  "stars": 991,
-  "forks": 112,
-  "openIssues": 5,
+  "stars": 1118,
+  "forks": 126,
+  "openIssues": 8,
   "createdAt": "2026-12-06T03:33:08Z",
-  "updatedAt": "2026-12-16T12:16:22Z",
-  "pushedAt": "2026-12-16T12:13:06Z",
+  "updatedAt": "2026-12-17T07:04:06Z",
+  "pushedAt": "2026-12-17T07:01:27Z",
   "topics": [
     "ai-agents",
     "entity-extraction",
@@ -39,7 +39,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 92,
+  "qualityScore": 93,
   "relevanceScore": 73,
-  "totalScore": 90
+  "totalScore": 91
 }

@@ -1,6 +1,6 @@
 {
   "slug": "sgl-project-sglang-omni",
-  "featuredDate": "2026-12-15",
+  "featuredDate": "2026-12-17",
   "fullName": "sgl-project/sglang-omni",
   "name": "sglang-omni",
   "owner": "sgl-project",
@@ -8,12 +8,12 @@
   "homepage": "https://sgl-project.github.io/sglang-omni/",
   "description": "High Performance Serving Runtime For Interactive Super Intelligence System",
   "language": "Python",
-  "stars": 2202,
-  "forks": 874,
-  "openIssues": 1422,
+  "stars": 2222,
+  "forks": 881,
+  "openIssues": 1450,
   "createdAt": "2026-01-07T06:58:29Z",
-  "updatedAt": "2026-12-15T17:29:35Z",
-  "pushedAt": "2026-12-15T20:05:23Z",
+  "updatedAt": "2026-12-17T07:03:46Z",
+  "pushedAt": "2026-12-17T05:58:15Z",
   "topics": [
     "asr",
     "audio-generation",
@@ -42,7 +42,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 96,
+  "qualityScore": 97,
   "relevanceScore": 65,
   "totalScore": 88
 }
