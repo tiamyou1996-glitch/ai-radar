@@ -1,6 +1,6 @@
 {
   "slug": "seriousoldman-simulator-controller",
-  "featuredDate": "2026-06-15",
+  "featuredDate": "2026-12-18",
   "fullName": "SeriousOldMan/Simulator-Controller",
   "name": "Simulator-Controller",
   "owner": "SeriousOldMan",
@@ -8,12 +8,12 @@
   "homepage": null,
   "description": "A virtual AI-based pit crew  for Sim Racing. Use the latest GPT technology to create a real life like experience when out on the track.",
   "language": "AutoHotkey",
-  "stars": 415,
-  "forks": 39,
+  "stars": 471,
+  "forks": 47,
   "openIssues": 0,
   "createdAt": "2020-12-06T15:17:37Z",
-  "updatedAt": "2026-06-15T06:34:37Z",
-  "pushedAt": "2026-06-15T06:34:32Z",
+  "updatedAt": "2026-12-16T21:31:08Z",
+  "pushedAt": "2026-12-18T06:14:22Z",
   "topics": [
     "agent",
     "artificial-intelligence",
@@ -43,7 +43,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 84,
+  "qualityScore": 85,
   "relevanceScore": 62,
   "totalScore": 83
 }

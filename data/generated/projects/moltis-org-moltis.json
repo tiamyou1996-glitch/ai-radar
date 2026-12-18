@@ -1,6 +1,6 @@
 {
   "slug": "moltis-org-moltis",
-  "featuredDate": "2026-07-17",
+  "featuredDate": "2026-12-18",
   "fullName": "moltis-org/moltis",
   "name": "moltis",
   "owner": "moltis-org",
@@ -8,12 +8,12 @@
   "homepage": "https://moltis.org",
   "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
   "language": "Rust",
-  "stars": 2782,
-  "forks": 328,
-  "openIssues": 91,
+  "stars": 3017,
+  "forks": 372,
+  "openIssues": 133,
   "createdAt": "2026-01-29T19:36:31Z",
-  "updatedAt": "2026-07-17T04:16:57Z",
-  "pushedAt": "2026-07-17T04:16:55Z",
+  "updatedAt": "2026-12-17T20:37:43Z",
+  "pushedAt": "2026-12-18T06:26:04Z",
   "topics": [
     "ai-agent",
     "ai-assistant",
@@ -37,8 +37,8 @@
     "Model"
   ],
   "source": "github",
-  "trendScore": 98,
+  "trendScore": 92,
   "qualityScore": 98,
   "relevanceScore": 69,
-  "totalScore": 92
+  "totalScore": 89
 }

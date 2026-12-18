@@ -1,6 +1,6 @@
 {
   "slug": "oceanbase-powercontext",
-  "featuredDate": "2026-12-08",
+  "featuredDate": "2026-12-18",
   "fullName": "oceanbase/powercontext",
   "name": "powercontext",
   "owner": "oceanbase",
@@ -8,12 +8,12 @@
   "homepage": "https://powercontext.oceanbase.io",
   "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).",
   "language": "Python",
-  "stars": 2069,
-  "forks": 696,
-  "openIssues": 210,
+  "stars": 2381,
+  "forks": 706,
+  "openIssues": 277,
   "createdAt": "2025-11-10T02:46:06Z",
-  "updatedAt": "2026-12-08T10:11:01Z",
-  "pushedAt": "2026-12-08T11:39:43Z",
+  "updatedAt": "2026-12-18T06:17:12Z",
+  "pushedAt": "2026-12-18T06:13:54Z",
   "topics": [
     "access-control",
     "agent",
@@ -45,7 +45,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 96,
+  "qualityScore": 97,
   "relevanceScore": 73,
-  "totalScore": 89
+  "totalScore": 90
 }
