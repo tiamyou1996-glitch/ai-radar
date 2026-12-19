@@ -1,6 +1,6 @@
 {
   "slug": "awslabs-cli-agent-orchestrator",
-  "featuredDate": "2026-11-08",
+  "featuredDate": "2026-12-19",
   "fullName": "awslabs/cli-agent-orchestrator",
   "name": "cli-agent-orchestrator",
   "owner": "awslabs",
@@ -8,12 +8,12 @@
   "homepage": "https://awslabs.github.io/cli-agent-orchestrator/",
   "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
   "language": "Python",
-  "stars": 1525,
-  "forks": 317,
-  "openIssues": 188,
+  "stars": 1984,
+  "forks": 406,
+  "openIssues": 274,
   "createdAt": "2025-07-29T14:16:56Z",
-  "updatedAt": "2026-11-08T07:06:05Z",
-  "pushedAt": "2026-11-08T07:10:46Z",
+  "updatedAt": "2026-12-19T05:45:35Z",
+  "pushedAt": "2026-12-19T05:38:42Z",
   "topics": [
     "agent-orchestration",
     "ai-agents",
@@ -45,7 +45,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 94,
+  "qualityScore": 96,
   "relevanceScore": 69,
   "totalScore": 88
 }

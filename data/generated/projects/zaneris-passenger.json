@@ -1,0 +1,39 @@
+{
+  "slug": "zaneris-passenger",
+  "featuredDate": "2026-12-19",
+  "fullName": "Zaneris/passenger",
+  "name": "passenger",
+  "owner": "Zaneris",
+  "repoUrl": "https://github.com/Zaneris/passenger",
+  "homepage": "https://passenger-ide.net",
+  "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+  "language": "C#",
+  "stars": 2315,
+  "forks": 163,
+  "openIssues": 179,
+  "createdAt": "2026-10-11T23:52:13Z",
+  "updatedAt": "2026-12-19T05:53:45Z",
+  "pushedAt": "2026-12-19T05:53:10Z",
+  "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp",
+    "profiler",
+    "roslyn"
+  ],
+  "summaryZh": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 97,
+  "relevanceScore": 62,
+  "totalScore": 90
+}

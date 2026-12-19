@@ -1,6 +1,6 @@
 {
   "slug": "rome-os-rome",
-  "featuredDate": "2026-12-17",
+  "featuredDate": "2026-12-19",
   "fullName": "rome-os/rome",
   "name": "rome",
   "owner": "rome-os",
@@ -10,10 +10,10 @@
   "language": "TypeScript",
   "stars": 1133,
   "forks": 76,
-  "openIssues": 411,
+  "openIssues": 440,
   "createdAt": "2026-08-23T06:15:15Z",
-  "updatedAt": "2026-12-17T04:39:05Z",
-  "pushedAt": "2026-12-17T07:07:59Z",
+  "updatedAt": "2026-12-19T05:50:26Z",
+  "pushedAt": "2026-12-19T06:03:51Z",
   "topics": [
     "agent",
     "agent-os",
