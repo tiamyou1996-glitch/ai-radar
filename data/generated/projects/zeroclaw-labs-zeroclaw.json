@@ -1,6 +1,6 @@
 {
   "slug": "zeroclaw-labs-zeroclaw",
-  "featuredDate": "2026-10-23",
+  "featuredDate": "2026-12-20",
   "fullName": "zeroclaw-labs/zeroclaw",
   "name": "zeroclaw",
   "owner": "zeroclaw-labs",
@@ -8,20 +8,25 @@
   "homepage": "https://www.zeroclaw.com/",
   "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
   "language": "Rust",
-  "stars": 33029,
-  "forks": 4988,
-  "openIssues": 1033,
+  "stars": 33831,
+  "forks": 5102,
+  "openIssues": 1191,
   "createdAt": "2026-02-13T08:56:04Z",
-  "updatedAt": "2026-10-23T05:53:06Z",
-  "pushedAt": "2026-10-23T05:53:03Z",
+  "updatedAt": "2026-12-20T04:16:26Z",
+  "pushedAt": "2026-12-20T06:02:55Z",
   "topics": [
     "agent",
     "agentic",
     "ai",
+    "ai-assistant",
+    "hermes-agent",
     "infra",
+    "llm",
     "ml",
     "openclaw",
     "os",
+    "rust",
+    "self-hosted",
     "zeroclaw"
   ],
   "summaryZh": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
@@ -29,11 +34,12 @@
   "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
   "tags": [
     "Agent",
-    "Infra"
+    "Infra",
+    "Model"
   ],
   "source": "github",
   "trendScore": 92,
   "qualityScore": 98,
-  "relevanceScore": 66,
-  "totalScore": 88
+  "relevanceScore": 73,
+  "totalScore": 90
 }

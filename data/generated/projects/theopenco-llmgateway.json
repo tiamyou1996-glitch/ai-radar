@@ -1,6 +1,6 @@
 {
   "slug": "theopenco-llmgateway",
-  "featuredDate": "2026-12-19",
+  "featuredDate": "2026-12-20",
   "fullName": "theopenco/llmgateway",
   "name": "llmgateway",
   "owner": "theopenco",
@@ -9,11 +9,11 @@
   "description": "Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.",
   "language": "TypeScript",
   "stars": 1785,
-  "forks": 208,
-  "openIssues": 105,
+  "forks": 209,
+  "openIssues": 56,
   "createdAt": "2025-04-12T18:37:18Z",
   "updatedAt": "2026-12-18T22:51:01Z",
-  "pushedAt": "2026-12-19T06:03:59Z",
+  "pushedAt": "2026-12-20T06:06:15Z",
   "topics": [
     "ai",
     "ai-gateway",

@@ -1,6 +1,6 @@
 {
   "slug": "cortexkit-aft",
-  "featuredDate": "2026-12-14",
+  "featuredDate": "2026-12-20",
   "fullName": "cortexkit/aft",
   "name": "aft",
   "owner": "cortexkit",
@@ -9,11 +9,11 @@
   "description": "Give your agent a proper IDE and OS. The sensorimotor cortex for coding agents (OpenCode + Pi), part of CortexKit: symbol-aware edits, semantic search, code health, fast grep/glob, bash compression, background tasks, PTY.",
   "language": "Rust",
   "stars": 356,
-  "forks": 50,
-  "openIssues": 80,
+  "forks": 51,
+  "openIssues": 71,
   "createdAt": "2026-03-15T14:10:55Z",
-  "updatedAt": "2026-12-14T09:54:10Z",
-  "pushedAt": "2026-12-14T15:31:15Z",
+  "updatedAt": "2026-12-18T20:10:52Z",
+  "pushedAt": "2026-12-20T06:02:17Z",
   "topics": [
     "agent-framework",
     "ai",
