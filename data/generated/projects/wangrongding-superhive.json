@@ -1,6 +1,6 @@
 {
   "slug": "wangrongding-superhive",
-  "featuredDate": "2026-12-05",
+  "featuredDate": "2026-12-21",
   "fullName": "wangrongding/SuperHive",
   "name": "SuperHive",
   "owner": "wangrongding",
@@ -8,12 +8,12 @@
   "homepage": "https://superhive.dev",
   "description": "An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.",
   "language": "TypeScript",
-  "stars": 848,
-  "forks": 52,
-  "openIssues": 1,
+  "stars": 1065,
+  "forks": 83,
+  "openIssues": 15,
   "createdAt": "2023-09-07T05:52:37Z",
-  "updatedAt": "2026-12-04T04:13:33Z",
-  "pushedAt": "2026-12-05T08:30:07Z",
+  "updatedAt": "2026-12-21T07:02:16Z",
+  "pushedAt": "2026-12-21T07:00:17Z",
   "topics": [
     "agent-collaboration",
     "ai-agents",
@@ -34,7 +34,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 91,
+  "qualityScore": 92,
   "relevanceScore": 62,
   "totalScore": 85
 }

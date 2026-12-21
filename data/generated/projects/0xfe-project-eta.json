@@ -1,6 +1,6 @@
 {
   "slug": "0xfe-project-eta",
-  "featuredDate": "2026-11-28",
+  "featuredDate": "2026-12-21",
   "fullName": "0xfe-project/eta",
   "name": "eta",
   "owner": "0xfe-project",
@@ -8,12 +8,12 @@
   "homepage": "https://eta.0xfe.tech",
   "description": "Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.",
   "language": "TypeScript",
-  "stars": 365,
-  "forks": 24,
-  "openIssues": 26,
+  "stars": 579,
+  "forks": 52,
+  "openIssues": 19,
   "createdAt": "2026-10-06T12:55:08Z",
-  "updatedAt": "2026-11-28T08:46:51Z",
-  "pushedAt": "2026-11-28T08:33:20Z",
+  "updatedAt": "2026-12-21T07:07:22Z",
+  "pushedAt": "2026-12-21T07:05:47Z",
   "topics": [
     "agent",
     "claude-code",
@@ -31,7 +31,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 86,
+  "qualityScore": 89,
   "relevanceScore": 73,
-  "totalScore": 88
+  "totalScore": 89
 }

@@ -1,0 +1,42 @@
+{
+  "slug": "sudhendra-pretrain-index",
+  "featuredDate": "2026-12-21",
+  "fullName": "Sudhendra/pretrain-index",
+  "name": "pretrain-index",
+  "owner": "Sudhendra",
+  "repoUrl": "https://github.com/Sudhendra/pretrain-index",
+  "homepage": "https://pretrain-index.pages.dev",
+  "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+  "language": "TypeScript",
+  "stars": 1253,
+  "forks": 350,
+  "openIssues": 2,
+  "createdAt": "2026-12-19T21:14:14Z",
+  "updatedAt": "2026-12-21T07:08:53Z",
+  "pushedAt": "2026-12-21T06:36:44Z",
+  "topics": [
+    "ai-agents",
+    "cloudflare-pages",
+    "foundation-models",
+    "knowledge-base",
+    "llm",
+    "machine-learning",
+    "mcp",
+    "mcp-server",
+    "multimodal",
+    "pretraining"
+  ],
+  "summaryZh": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "RAG",
+    "Vision"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 93,
+  "relevanceScore": 73,
+  "totalScore": 91
+}
