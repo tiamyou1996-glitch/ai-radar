@@ -1,6 +1,6 @@
 {
   "slug": "mirabase-mirabase",
-  "featuredDate": "2026-12-20",
+  "featuredDate": "2026-12-22",
   "fullName": "mirabase/mirabase",
   "name": "mirabase",
   "owner": "mirabase",
@@ -8,12 +8,12 @@
   "homepage": "https://mirabase.io",
   "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
   "language": "TypeScript",
-  "stars": 917,
-  "forks": 26,
-  "openIssues": 93,
+  "stars": 1157,
+  "forks": 62,
+  "openIssues": 83,
   "createdAt": "2026-12-07T09:34:39Z",
-  "updatedAt": "2026-12-20T05:57:28Z",
-  "pushedAt": "2026-12-20T05:50:29Z",
+  "updatedAt": "2026-12-22T07:14:34Z",
+  "pushedAt": "2026-12-22T07:26:24Z",
   "topics": [
     "agent-memory",
     "agentic-ai",
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 92,
+  "qualityScore": 93,
   "relevanceScore": 73,
-  "totalScore": 90
+  "totalScore": 91
 }
