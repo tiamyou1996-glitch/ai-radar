@@ -1,0 +1,36 @@
+{
+  "slug": "open-gsd-gsd-core",
+  "featuredDate": "2026-12-23",
+  "fullName": "open-gsd/gsd-core",
+  "name": "gsd-core",
+  "owner": "open-gsd",
+  "repoUrl": "https://github.com/open-gsd/gsd-core",
+  "homepage": "https://opengsd.net",
+  "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+  "language": "JavaScript",
+  "stars": 12511,
+  "forks": 917,
+  "openIssues": 477,
+  "createdAt": "2026-05-22T11:36:21Z",
+  "updatedAt": "2026-12-23T06:44:51Z",
+  "pushedAt": "2026-12-23T06:25:00Z",
+  "topics": [
+    "claude-code",
+    "context-engineering",
+    "meta-prompting",
+    "spec-driven-development"
+  ],
+  "summaryZh": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
+  "tags": [
+    "Agent",
+    "Coding",
+    "Infra"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 73,
+  "totalScore": 90
+}

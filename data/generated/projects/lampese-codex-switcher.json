@@ -1,0 +1,38 @@
+{
+  "slug": "lampese-codex-switcher",
+  "featuredDate": "2026-12-23",
+  "fullName": "Lampese/codex-switcher",
+  "name": "codex-switcher",
+  "owner": "Lampese",
+  "repoUrl": "https://github.com/Lampese/codex-switcher",
+  "homepage": null,
+  "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
+  "language": "Rust",
+  "stars": 989,
+  "forks": 171,
+  "openIssues": 70,
+  "createdAt": "2026-01-14T02:44:13Z",
+  "updatedAt": "2026-12-23T02:33:49Z",
+  "pushedAt": "2026-12-23T07:00:30Z",
+  "topics": [
+    "agent",
+    "codex",
+    "openai",
+    "openai-codex",
+    "tauri",
+    "vibe",
+    "vibe-coding"
+  ],
+  "summaryZh": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 89,
+  "relevanceScore": 62,
+  "totalScore": 84
+}

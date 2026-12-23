@@ -1,0 +1,37 @@
+{
+  "slug": "openchamber-openchamber",
+  "featuredDate": "2026-12-23",
+  "fullName": "openchamber/openchamber",
+  "name": "openchamber",
+  "owner": "openchamber",
+  "repoUrl": "https://github.com/openchamber/openchamber",
+  "homepage": "https://openchamber.dev/",
+  "description": "Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.",
+  "language": "TypeScript",
+  "stars": 13983,
+  "forks": 1687,
+  "openIssues": 782,
+  "createdAt": "2025-09-11T10:34:59Z",
+  "updatedAt": "2026-12-23T06:55:11Z",
+  "pushedAt": "2026-12-23T06:43:30Z",
+  "topics": [
+    "agentic-engineering",
+    "agents",
+    "ai",
+    "enginering",
+    "opencode"
+  ],
+  "summaryZh": "Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 98,
+  "relevanceScore": 69,
+  "totalScore": 89
+}

@@ -1,6 +1,6 @@
 {
   "slug": "fudan-generative-vision-remory",
-  "featuredDate": "2026-10-20",
+  "featuredDate": "2026-12-23",
   "fullName": "fudan-generative-vision/Remory",
   "name": "Remory",
   "owner": "fudan-generative-vision",
@@ -8,12 +8,12 @@
   "homepage": null,
   "description": "Remory: Learning Residual Memory for Context Compaction",
   "language": "Python",
-  "stars": 304,
-  "forks": 31,
-  "openIssues": 1,
+  "stars": 1553,
+  "forks": 62,
+  "openIssues": 2,
   "createdAt": "2026-10-07T06:10:54Z",
-  "updatedAt": "2026-10-20T05:44:09Z",
-  "pushedAt": "2026-10-20T05:44:05Z",
+  "updatedAt": "2026-12-21T17:27:20Z",
+  "pushedAt": "2026-12-23T06:49:49Z",
   "topics": [
     "context-compaction",
     "inference",
@@ -30,7 +30,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 82,
+  "qualityScore": 91,
   "relevanceScore": 73,
-  "totalScore": 87
+  "totalScore": 90
 }
