@@ -1,6 +1,6 @@
 {
   "slug": "d-kuro-gwq",
-  "featuredDate": "2026-05-02",
+  "featuredDate": "2026-12-24",
   "fullName": "d-kuro/gwq",
   "name": "gwq",
   "owner": "d-kuro",
@@ -8,12 +8,12 @@
   "homepage": null,
   "description": "🌳 Git worktree manager with fuzzy finder - Work on multiple branches simultaneously, perfect for parallel AI coding workflows 🍋",
   "language": "Go",
-  "stars": 403,
-  "forks": 16,
-  "openIssues": 3,
+  "stars": 486,
+  "forks": 26,
+  "openIssues": 8,
   "createdAt": "2025-05-26T10:48:05Z",
-  "updatedAt": "2026-05-02T04:24:29Z",
-  "pushedAt": "2026-05-02T04:24:26Z",
+  "updatedAt": "2026-12-22T02:10:03Z",
+  "pushedAt": "2026-12-24T06:54:05Z",
   "topics": [
     "ai",
     "coding-agent",
@@ -29,7 +29,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 84,
+  "qualityScore": 85,
   "relevanceScore": 62,
   "totalScore": 83
 }

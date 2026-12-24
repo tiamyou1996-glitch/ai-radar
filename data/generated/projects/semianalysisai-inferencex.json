@@ -1,6 +1,6 @@
 {
   "slug": "semianalysisai-inferencex",
-  "featuredDate": "2026-12-19",
+  "featuredDate": "2026-12-24",
   "fullName": "SemiAnalysisAI/InferenceX",
   "name": "InferenceX",
   "owner": "SemiAnalysisAI",
@@ -8,12 +8,12 @@
   "homepage": "https://inferencex.com/",
   "description": "Open Source AI Accelerator Research Platform Standard / 开源推理研究平台",
   "language": "Python",
-  "stars": 2209,
-  "forks": 415,
-  "openIssues": 154,
+  "stars": 2233,
+  "forks": 421,
+  "openIssues": 186,
   "createdAt": "2025-07-12T20:07:46Z",
-  "updatedAt": "2026-12-19T05:39:14Z",
-  "pushedAt": "2026-12-19T05:51:30Z",
+  "updatedAt": "2026-12-24T05:05:00Z",
+  "pushedAt": "2026-12-24T07:02:23Z",
   "topics": [
     "agentic",
     "agentic-ai",
@@ -44,7 +44,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 96,
+  "qualityScore": 97,
   "relevanceScore": 73,
-  "totalScore": 89
+  "totalScore": 90
 }

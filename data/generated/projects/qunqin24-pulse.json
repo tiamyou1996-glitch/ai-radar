@@ -1,6 +1,6 @@
 {
   "slug": "qunqin24-pulse",
-  "featuredDate": "2026-10-12",
+  "featuredDate": "2026-12-24",
   "fullName": "qunqin24/Pulse",
   "name": "Pulse",
   "owner": "qunqin24",
@@ -8,12 +8,12 @@
   "homepage": "https://github.com/qunqin24/Pulse/releases/latest",
   "description": "Know how much Claude Code, Codex, Cursor, Copilot and 70+ other AI coding tools you have left — a free, open-source macOS monitor on the edge of your screen.",
   "language": "Swift",
-  "stars": 527,
-  "forks": 54,
-  "openIssues": 1,
+  "stars": 712,
+  "forks": 81,
+  "openIssues": 3,
   "createdAt": "2026-08-30T09:42:29Z",
-  "updatedAt": "2026-10-12T07:05:26Z",
-  "pushedAt": "2026-10-12T07:05:21Z",
+  "updatedAt": "2026-12-24T03:35:57Z",
+  "pushedAt": "2026-12-24T07:16:25Z",
   "topics": [
     "ai-tools",
     "antigravity",
@@ -45,7 +45,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 88,
+  "qualityScore": 90,
   "relevanceScore": 58,
   "totalScore": 86
 }

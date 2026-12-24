@@ -1,19 +1,19 @@
 {
   "slug": "simplexai-labs-polystrata",
-  "featuredDate": "2026-11-23",
+  "featuredDate": "2026-12-24",
   "fullName": "simplexai-labs/PolyStrata",
   "name": "PolyStrata",
   "owner": "simplexai-labs",
   "repoUrl": "https://github.com/simplexai-labs/PolyStrata",
-  "homepage": null,
+  "homepage": "https://heylinger.com/docs/models/polystrata",
   "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
   "language": "C++",
-  "stars": 1393,
-  "forks": 187,
-  "openIssues": 48,
+  "stars": 3098,
+  "forks": 429,
+  "openIssues": 93,
   "createdAt": "2026-10-06T21:09:40Z",
-  "updatedAt": "2026-11-23T08:55:54Z",
-  "pushedAt": "2026-11-23T08:52:53Z",
+  "updatedAt": "2026-12-24T06:19:03Z",
+  "pushedAt": "2026-12-24T07:15:37Z",
   "topics": [
     "anthropic-api",
     "cuda",
@@ -39,7 +39,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 91,
+  "qualityScore": 98,
   "relevanceScore": 69,
-  "totalScore": 89
+  "totalScore": 92
 }
