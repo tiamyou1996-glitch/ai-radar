@@ -1,0 +1,37 @@
+{
+  "slug": "hydra-db-selfgraph",
+  "featuredDate": "2026-12-25",
+  "fullName": "hydra-db/selfgraph",
+  "name": "selfgraph",
+  "owner": "hydra-db",
+  "repoUrl": "https://github.com/hydra-db/selfgraph",
+  "homepage": "https://github.com/hydra-db/selfgraph",
+  "description": "Build and query versioned context graphs for AI agents, with any graph database. Fastest way to build ontologies.",
+  "language": "Python",
+  "stars": 388,
+  "forks": 134,
+  "openIssues": 76,
+  "createdAt": "2026-11-04T05:07:01Z",
+  "updatedAt": "2026-12-23T11:26:44Z",
+  "pushedAt": "2026-12-25T07:31:02Z",
+  "topics": [
+    "agent",
+    "graphs",
+    "knowledge-graph",
+    "knowledge-graphs",
+    "knowledge-management",
+    "ontology"
+  ],
+  "summaryZh": "Build and query versioned context graphs for AI agents, with any graph database. Fastest way to build ontologies. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "RAG"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 87,
+  "relevanceScore": 66,
+  "totalScore": 87
+}

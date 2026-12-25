@@ -1,0 +1,42 @@
+{
+  "slug": "anotiawang-deepfolio",
+  "featuredDate": "2026-12-25",
+  "fullName": "AnotiaWang/deepfolio",
+  "name": "deepfolio",
+  "owner": "AnotiaWang",
+  "repoUrl": "https://github.com/AnotiaWang/deepfolio",
+  "homepage": "https://deep-research.ataw.top",
+  "description": "AI deep-research agent that turns any question into a cited report: plans searches, reads real sources, verifies evidence. Self-hosted, multi-provider, Docker-ready.",
+  "language": "TypeScript",
+  "stars": 2239,
+  "forks": 318,
+  "openIssues": 11,
+  "createdAt": "2025-02-10T05:56:43Z",
+  "updatedAt": "2026-12-24T14:34:46Z",
+  "pushedAt": "2026-12-25T07:33:58Z",
+  "topics": [
+    "ai-agent",
+    "citations",
+    "deep-research",
+    "docker",
+    "llm",
+    "nuxtjs",
+    "rag",
+    "research-assistant",
+    "self-hosted",
+    "web-search"
+  ],
+  "summaryZh": "AI deep-research agent that turns any question into a cited report: plans searches, reads real sources, verifies evidence. Self-hosted, multi-provider, Docker-ready. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "RAG",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 97,
+  "relevanceScore": 73,
+  "totalScore": 90
+}

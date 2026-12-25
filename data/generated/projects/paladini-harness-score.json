@@ -1,0 +1,42 @@
+{
+  "slug": "paladini-harness-score",
+  "featuredDate": "2026-12-25",
+  "fullName": "paladini/harness-score",
+  "name": "harness-score",
+  "owner": "paladini",
+  "repoUrl": "https://github.com/paladini/harness-score",
+  "homepage": "https://paladini.github.io/harness-score/",
+  "description": "Your AI coding agent is only as reliable as the harness around it. Measure that harness in seconds with harness-score.",
+  "language": "TypeScript",
+  "stars": 674,
+  "forks": 61,
+  "openIssues": 17,
+  "createdAt": "2026-07-11T03:25:42Z",
+  "updatedAt": "2026-12-24T14:12:10Z",
+  "pushedAt": "2026-12-25T06:56:53Z",
+  "topics": [
+    "ai-agents",
+    "ai-assisted-development",
+    "cli",
+    "cursor",
+    "cursor-plugin",
+    "developer-tools",
+    "guardrails",
+    "harness-engineering",
+    "maturity-model",
+    "static-analysis"
+  ],
+  "summaryZh": "Your AI coding agent is only as reliable as the harness around it. Measure that harness in seconds with harness-score. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 90,
+  "relevanceScore": 69,
+  "totalScore": 89
+}
