@@ -1,6 +1,6 @@
 {
   "slug": "autonomous-ai-physical-ai",
-  "featuredDate": "2026-12-20",
+  "featuredDate": "2026-12-26",
   "fullName": "autonomous-ai/physical-ai",
   "name": "physical-ai",
   "owner": "autonomous-ai",
@@ -8,12 +8,12 @@
   "homepage": "https://autonomous.ai/lamp",
   "description": "The open-source operating system for agentic robotics. Give any AI agent a body and any robot a mind.",
   "language": "Rust",
-  "stars": 619,
-  "forks": 90,
-  "openIssues": 94,
+  "stars": 677,
+  "forks": 95,
+  "openIssues": 92,
   "createdAt": "2026-06-04T17:37:16Z",
-  "updatedAt": "2026-12-20T04:39:38Z",
-  "pushedAt": "2026-12-20T06:07:06Z",
+  "updatedAt": "2026-12-25T13:30:47Z",
+  "pushedAt": "2026-12-26T07:11:32Z",
   "topics": [
     "agentic-ai",
     "ai-agents",
@@ -41,7 +41,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 89,
+  "qualityScore": 90,
   "relevanceScore": 69,
   "totalScore": 86
 }

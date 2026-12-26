@@ -1,6 +1,6 @@
 {
   "slug": "xorbitsai-inference",
-  "featuredDate": "2026-12-25",
+  "featuredDate": "2026-12-26",
   "fullName": "xorbitsai/inference",
   "name": "inference",
   "owner": "xorbitsai",
@@ -9,11 +9,11 @@
   "description": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
   "language": "Python",
   "stars": 9750,
-  "forks": 951,
-  "openIssues": 49,
+  "forks": 958,
+  "openIssues": 61,
   "createdAt": "2023-06-14T07:05:04Z",
-  "updatedAt": "2026-12-25T07:36:02Z",
-  "pushedAt": "2026-12-25T07:10:06Z",
+  "updatedAt": "2026-12-25T17:57:24Z",
+  "pushedAt": "2026-12-26T06:36:31Z",
   "topics": [
     "artificial-intelligence",
     "diffusers",

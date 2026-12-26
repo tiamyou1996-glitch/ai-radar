@@ -1,0 +1,41 @@
+{
+  "slug": "nvlabs-nanolize",
+  "featuredDate": "2026-12-26",
+  "fullName": "NVlabs/nanolize",
+  "name": "nanolize",
+  "owner": "NVlabs",
+  "repoUrl": "https://github.com/NVlabs/nanolize",
+  "homepage": "https://nvlabs.github.io/nanolize/",
+  "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+  "language": "Python",
+  "stars": 3140,
+  "forks": 226,
+  "openIssues": 13,
+  "createdAt": "2026-12-04T16:03:58Z",
+  "updatedAt": "2026-12-26T07:11:15Z",
+  "pushedAt": "2026-12-26T07:08:48Z",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "code2video",
+    "codex",
+    "coding-agents",
+    "harness-engineering",
+    "llm",
+    "mcp",
+    "token-efficiency"
+  ],
+  "summaryZh": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding",
+    "Video"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 98,
+  "relevanceScore": 69,
+  "totalScore": 92
+}

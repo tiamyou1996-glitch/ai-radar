@@ -1,6 +1,6 @@
 {
   "slug": "missuo-tokens",
-  "featuredDate": "2026-11-26",
+  "featuredDate": "2026-12-26",
   "fullName": "missuo/tokens",
   "name": "tokens",
   "owner": "missuo",
@@ -8,12 +8,12 @@
   "homepage": "https://tokens.ci",
   "description": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale.",
   "language": "Rust",
-  "stars": 421,
-  "forks": 35,
-  "openIssues": 5,
+  "stars": 540,
+  "forks": 45,
+  "openIssues": 2,
   "createdAt": "2026-05-31T11:09:47Z",
-  "updatedAt": "2026-11-26T09:01:51Z",
-  "pushedAt": "2026-11-26T09:24:15Z",
+  "updatedAt": "2026-12-25T22:16:07Z",
+  "pushedAt": "2026-12-26T06:38:39Z",
   "topics": [],
   "summaryZh": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
@@ -23,8 +23,8 @@
     "Coding"
   ],
   "source": "github",
-  "trendScore": 98,
-  "qualityScore": 87,
+  "trendScore": 92,
+  "qualityScore": 89,
   "relevanceScore": 62,
-  "totalScore": 86
+  "totalScore": 84
 }
