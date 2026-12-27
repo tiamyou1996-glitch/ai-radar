@@ -1,6 +1,6 @@
 {
   "slug": "aqm857886159-nomi",
-  "featuredDate": "2026-12-26",
+  "featuredDate": "2026-12-27",
   "fullName": "aqm857886159/Nomi",
   "name": "Nomi",
   "owner": "aqm857886159",
@@ -10,10 +10,10 @@
   "language": "TypeScript",
   "stars": 722,
   "forks": 157,
-  "openIssues": 38,
+  "openIssues": 65,
   "createdAt": "2026-05-04T13:38:29Z",
   "updatedAt": "2026-12-26T02:04:33Z",
-  "pushedAt": "2026-12-26T07:10:57Z",
+  "pushedAt": "2026-12-27T07:02:12Z",
   "topics": [
     "ai-agent",
     "ai-video",

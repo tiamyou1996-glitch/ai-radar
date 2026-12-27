@@ -1,0 +1,43 @@
+{
+  "slug": "kenveroworks-benson",
+  "featuredDate": "2026-12-27",
+  "fullName": "kenveroworks/benson",
+  "name": "benson",
+  "owner": "kenveroworks",
+  "repoUrl": "https://github.com/kenveroworks/benson",
+  "homepage": "https://usebenson.com",
+  "description": "The fastest open-source Skydive alternative for macOS, Windows and Linux (native Swift and .NET, 100% local voice, BYOK, no telemetry)",
+  "language": "Swift",
+  "stars": 327,
+  "forks": 54,
+  "openIssues": 7,
+  "createdAt": "2026-12-16T16:36:11Z",
+  "updatedAt": "2026-12-27T06:54:20Z",
+  "pushedAt": "2026-12-27T06:53:45Z",
+  "topics": [
+    "agent",
+    "apple-silicon",
+    "byok",
+    "computer-use",
+    "csharp",
+    "dotnet",
+    "macos",
+    "skydive",
+    "skydive-alternative",
+    "swift",
+    "voice-assistant",
+    "windows"
+  ],
+  "summaryZh": "The fastest open-source Skydive alternative for macOS, Windows and Linux (native Swift and .NET, 100% local voice, BYOK, no telemetry) 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Audio"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 86,
+  "relevanceScore": 62,
+  "totalScore": 86
+}
