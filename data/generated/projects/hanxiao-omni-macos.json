@@ -1,6 +1,6 @@
 {
   "slug": "hanxiao-omni-macos",
-  "featuredDate": "2026-12-24",
+  "featuredDate": "2026-12-28",
   "fullName": "hanxiao/omni-macos",
   "name": "omni-macos",
   "owner": "hanxiao",
@@ -8,12 +8,12 @@
   "homepage": "https://hanxiao.io/omni/",
   "description": "Search your Mac by meaning: documents, code, photos, recordings and videos, in any language. A native macOS app that runs entirely on Apple silicon, with a command line and MCP server for AI agents.",
   "language": "Swift",
-  "stars": 371,
-  "forks": 31,
-  "openIssues": 4,
+  "stars": 397,
+  "forks": 34,
+  "openIssues": 5,
   "createdAt": "2026-06-01T04:38:20Z",
-  "updatedAt": "2026-12-24T05:30:31Z",
-  "pushedAt": "2026-12-24T07:15:37Z",
+  "updatedAt": "2026-12-28T04:24:55Z",
+  "pushedAt": "2026-12-28T07:45:58Z",
   "topics": [
     "ai-agents",
     "apple-silicon",
@@ -43,7 +43,7 @@
   ],
   "source": "github",
   "trendScore": 92,
-  "qualityScore": 86,
+  "qualityScore": 87,
   "relevanceScore": 73,
   "totalScore": 86
 }

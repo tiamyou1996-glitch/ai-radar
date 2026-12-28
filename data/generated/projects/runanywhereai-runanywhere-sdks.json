@@ -1,6 +1,6 @@
 {
   "slug": "runanywhereai-runanywhere-sdks",
-  "featuredDate": "2026-12-27",
+  "featuredDate": "2026-12-28",
   "fullName": "RunanywhereAI/runanywhere-sdks",
   "name": "runanywhere-sdks",
   "owner": "RunanywhereAI",
@@ -9,11 +9,11 @@
   "description": "Production ready toolkit to run AI locally",
   "language": "C++",
   "stars": 10362,
-  "forks": 435,
-  "openIssues": 293,
+  "forks": 436,
+  "openIssues": 284,
   "createdAt": "2025-07-22T01:23:34Z",
-  "updatedAt": "2026-12-26T16:12:38Z",
-  "pushedAt": "2026-12-27T06:33:41Z",
+  "updatedAt": "2026-12-28T06:24:10Z",
+  "pushedAt": "2026-12-28T07:17:36Z",
   "topics": [
     "android",
     "apple-intelligence",

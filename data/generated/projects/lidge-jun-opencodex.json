@@ -1,6 +1,6 @@
 {
   "slug": "lidge-jun-opencodex",
-  "featuredDate": "2026-12-10",
+  "featuredDate": "2026-12-28",
   "fullName": "lidge-jun/opencodex",
   "name": "opencodex",
   "owner": "lidge-jun",
@@ -8,12 +8,12 @@
   "homepage": "https://opencodex.me/",
   "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
   "language": "TypeScript",
-  "stars": 18971,
-  "forks": 1549,
-  "openIssues": 133,
+  "stars": 19230,
+  "forks": 1595,
+  "openIssues": 84,
   "createdAt": "2026-06-18T23:03:18Z",
-  "updatedAt": "2026-12-10T15:03:46Z",
-  "pushedAt": "2026-12-10T15:15:09Z",
+  "updatedAt": "2026-12-28T07:37:39Z",
+  "pushedAt": "2026-12-28T07:54:33Z",
   "topics": [
     "ai-gateway",
     "ai-tools",
@@ -44,8 +44,8 @@
     "Model"
   ],
   "source": "github",
-  "trendScore": 98,
+  "trendScore": 92,
   "qualityScore": 98,
   "relevanceScore": 58,
-  "totalScore": 89
+  "totalScore": 87
 }

@@ -1,0 +1,43 @@
+{
+  "slug": "sss-sunshine-qwendive",
+  "featuredDate": "2026-12-28",
+  "fullName": "SSS-Sunshine/QwenDive",
+  "name": "QwenDive",
+  "owner": "SSS-Sunshine",
+  "repoUrl": "https://github.com/SSS-Sunshine/QwenDive",
+  "homepage": null,
+  "description": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+  "language": "Python",
+  "stars": 311,
+  "forks": 50,
+  "openIssues": 3,
+  "createdAt": "2026-12-26T10:37:48Z",
+  "updatedAt": "2026-12-28T07:40:38Z",
+  "pushedAt": "2026-12-28T07:24:46Z",
+  "topics": [
+    "computer-use-agent",
+    "desktop-agent",
+    "desktop-copilot",
+    "full-duplex",
+    "multimodal",
+    "qwen",
+    "sensevoice",
+    "speech-to-speech",
+    "vllm",
+    "voice-assistant",
+    "windows-uia"
+  ],
+  "summaryZh": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Vision",
+    "Audio"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 82,
+  "relevanceScore": 69,
+  "totalScore": 86
+}
