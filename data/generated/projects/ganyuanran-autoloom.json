@@ -1,0 +1,42 @@
+{
+  "slug": "ganyuanran-autoloom",
+  "featuredDate": "2026-12-29",
+  "fullName": "GanyuanRan/Autoloom",
+  "name": "Autoloom",
+  "owner": "GanyuanRan",
+  "repoUrl": "https://github.com/GanyuanRan/Autoloom",
+  "homepage": "autoloom.codes/",
+  "description": "AI coding with Aegis governance built into execution: baseline-aware changes, evidence-backed delivery. Free desktop client, your choice of model. 将哲科思维融入 AI 开发执行，让变更有依据、交付有证据。用创意编织现实。",
+  "language": "JavaScript",
+  "stars": 617,
+  "forks": 22,
+  "openIssues": 0,
+  "createdAt": "2026-09-30T12:40:15Z",
+  "updatedAt": "2026-12-29T07:47:14Z",
+  "pushedAt": "2026-12-29T07:45:14Z",
+  "topics": [
+    "aegis",
+    "agentic-coding",
+    "ai-agent",
+    "ai-coding",
+    "coding-agent",
+    "deepseek-harness",
+    "desktop-app",
+    "developer-tools",
+    "engineering-governance",
+    "software-development"
+  ],
+  "summaryZh": "AI coding with Aegis governance built into execution: baseline-aware changes, evidence-backed delivery. Free desktop client, your choice of model. 将哲科思维融入 AI 开发执行，让变更有依据、交付有证据。用创意编织现实。 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 89,
+  "relevanceScore": 69,
+  "totalScore": 88
+}

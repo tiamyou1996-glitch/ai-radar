@@ -1,0 +1,42 @@
+{
+  "slug": "future-agi-trajectdb",
+  "featuredDate": "2026-12-29",
+  "fullName": "future-agi/trajectdb",
+  "name": "trajectdb",
+  "owner": "future-agi",
+  "repoUrl": "https://github.com/future-agi/trajectdb",
+  "homepage": "https://future-agi.github.io/trajectdb/",
+  "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+  "language": "Rust",
+  "stars": 309,
+  "forks": 17,
+  "openIssues": 55,
+  "createdAt": "2026-12-14T13:27:06Z",
+  "updatedAt": "2026-12-29T08:06:30Z",
+  "pushedAt": "2026-12-29T06:57:09Z",
+  "topics": [
+    "ai-agents",
+    "clickhouse",
+    "database",
+    "mcp",
+    "multimodal",
+    "observability",
+    "opentelemetry",
+    "postgresql",
+    "rlvr",
+    "rust"
+  ],
+  "summaryZh": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Vision",
+    "Audio"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 85,
+  "relevanceScore": 69,
+  "totalScore": 87
+}

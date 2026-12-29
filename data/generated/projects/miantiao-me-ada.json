@@ -1,0 +1,41 @@
+{
+  "slug": "miantiao-me-ada",
+  "featuredDate": "2026-12-29",
+  "fullName": "miantiao-me/ada",
+  "name": "ada",
+  "owner": "miantiao-me",
+  "repoUrl": "https://github.com/miantiao-me/ada",
+  "homepage": "https://ada.agi.li",
+  "description": "Headless Agent for ADEs, shells, and CI. One Go binary with a CLI and native Agent Client Protocol (ACP) support.",
+  "language": "Go",
+  "stars": 378,
+  "forks": 69,
+  "openIssues": 0,
+  "createdAt": "2023-11-22T08:05:08Z",
+  "updatedAt": "2026-12-27T13:43:50Z",
+  "pushedAt": "2026-12-29T08:03:46Z",
+  "topics": [
+    "acp",
+    "agent",
+    "agent-client-protocol",
+    "ai-agent",
+    "ci",
+    "cli",
+    "developer-tools",
+    "go",
+    "headless",
+    "mcp"
+  ],
+  "summaryZh": "Headless Agent for ADEs, shells, and CI. One Go binary with a CLI and native Agent Client Protocol (ACP) support. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding"
+  ],
+  "source": "github",
+  "trendScore": 92,
+  "qualityScore": 87,
+  "relevanceScore": 62,
+  "totalScore": 84
+}

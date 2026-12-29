@@ -1,6 +1,6 @@
 {
   "slug": "tencentcloud-octop",
-  "featuredDate": "2026-12-24",
+  "featuredDate": "2026-12-29",
   "fullName": "TencentCloud/Octop",
   "name": "Octop",
   "owner": "TencentCloud",
@@ -8,30 +8,36 @@
   "homepage": "https://octop.cloud",
   "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
   "language": "Python",
-  "stars": 13913,
-  "forks": 1962,
-  "openIssues": 750,
+  "stars": 14097,
+  "forks": 1980,
+  "openIssues": 794,
   "createdAt": "2026-07-08T12:54:20Z",
-  "updatedAt": "2026-12-24T07:18:55Z",
-  "pushedAt": "2026-12-24T07:08:10Z",
+  "updatedAt": "2026-12-29T08:05:01Z",
+  "pushedAt": "2026-12-29T08:02:57Z",
   "topics": [
     "agent",
+    "agent-memory",
     "agentic-ai",
-    "ai",
-    "ai-agent",
-    "ai-agents",
+    "docker",
+    "harness",
+    "knowledge-base",
     "local-first",
-    "long-term-memory"
+    "long-term-memory",
+    "multi-agent",
+    "openclaw",
+    "python",
+    "self-hosted"
   ],
   "summaryZh": "A smarter, self-hosted AI assistant — multi-user, multi-agent. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
   "tags": [
-    "Agent"
+    "Agent",
+    "RAG"
   ],
   "source": "github",
   "trendScore": 98,
   "qualityScore": 98,
-  "relevanceScore": 55,
-  "totalScore": 89
+  "relevanceScore": 66,
+  "totalScore": 91
 }
