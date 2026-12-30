@@ -1,6 +1,6 @@
 {
   "slug": "sss-sunshine-qwendive",
-  "featuredDate": "2026-12-28",
+  "featuredDate": "2026-12-30",
   "fullName": "SSS-Sunshine/QwenDive",
   "name": "QwenDive",
   "owner": "SSS-Sunshine",
@@ -8,12 +8,12 @@
   "homepage": null,
   "description": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
   "language": "Python",
-  "stars": 311,
-  "forks": 50,
-  "openIssues": 3,
+  "stars": 400,
+  "forks": 59,
+  "openIssues": 1,
   "createdAt": "2026-12-26T10:37:48Z",
-  "updatedAt": "2026-12-28T07:40:38Z",
-  "pushedAt": "2026-12-28T07:24:46Z",
+  "updatedAt": "2026-12-30T07:44:00Z",
+  "pushedAt": "2026-12-30T07:00:32Z",
   "topics": [
     "computer-use-agent",
     "desktop-agent",
@@ -37,7 +37,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 82,
+  "qualityScore": 84,
   "relevanceScore": 69,
-  "totalScore": 86
+  "totalScore": 87
 }

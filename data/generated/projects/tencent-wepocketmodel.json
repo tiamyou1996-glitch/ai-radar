@@ -1,6 +1,6 @@
 {
   "slug": "tencent-wepocketmodel",
-  "featuredDate": "2026-12-07",
+  "featuredDate": "2026-12-30",
   "fullName": "Tencent/WePocketModel",
   "name": "WePocketModel",
   "owner": "Tencent",
@@ -8,12 +8,12 @@
   "homepage": null,
   "description": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.",
   "language": "Python",
-  "stars": 1020,
-  "forks": 24,
+  "stars": 1311,
+  "forks": 33,
   "openIssues": 7,
   "createdAt": "2026-11-16T11:50:51Z",
-  "updatedAt": "2026-12-07T09:22:53Z",
-  "pushedAt": "2026-12-07T09:33:24Z",
+  "updatedAt": "2026-12-29T16:18:08Z",
+  "pushedAt": "2026-12-30T06:44:18Z",
   "topics": [
     "embedding",
     "generation",
@@ -32,7 +32,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 89,
+  "qualityScore": 91,
   "relevanceScore": 69,
-  "totalScore": 88
+  "totalScore": 89
 }

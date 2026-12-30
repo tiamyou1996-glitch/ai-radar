@@ -1,0 +1,41 @@
+{
+  "slug": "wzc520pyfm-open-intelligent-ui",
+  "featuredDate": "2026-12-30",
+  "fullName": "wzc520pyfm/open-intelligent-ui",
+  "name": "open-intelligent-ui",
+  "owner": "wzc520pyfm",
+  "repoUrl": "https://github.com/wzc520pyfm/open-intelligent-ui",
+  "homepage": "https://open-intelligent-ui.pages.dev",
+  "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+  "language": "TypeScript",
+  "stars": 1742,
+  "forks": 18,
+  "openIssues": 0,
+  "createdAt": "2026-11-22T06:22:10Z",
+  "updatedAt": "2026-12-30T07:49:43Z",
+  "pushedAt": "2026-12-30T07:38:48Z",
+  "topics": [
+    "ag-ui",
+    "agent",
+    "ai",
+    "designmd",
+    "generative-ai",
+    "genui",
+    "llm",
+    "react",
+    "ui-sdk",
+    "vue"
+  ],
+  "summaryZh": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 95,
+  "relevanceScore": 62,
+  "totalScore": 89
+}
