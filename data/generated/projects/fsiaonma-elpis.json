@@ -1,0 +1,39 @@
+{
+  "slug": "fsiaonma-elpis",
+  "featuredDate": "2026-12-31",
+  "fullName": "fsiaonma/elpis",
+  "name": "elpis",
+  "owner": "fsiaonma",
+  "repoUrl": "https://github.com/fsiaonma/elpis",
+  "homepage": "https://fsiaonma.github.io/elpis/",
+  "description": "Elpis is a TypeScript full-stack framework for building and maintaining web apps with AI coding assistants. Share business rules across HTTP endpoints and optional agents.",
+  "language": "JavaScript",
+  "stars": 635,
+  "forks": 17,
+  "openIssues": 0,
+  "createdAt": "2026-09-29T02:19:22Z",
+  "updatedAt": "2026-12-30T02:25:44Z",
+  "pushedAt": "2026-12-31T07:42:28Z",
+  "topics": [
+    "ai-agents",
+    "ai-assisted-development",
+    "full-stack",
+    "langgraph",
+    "nestjs",
+    "typescript",
+    "vite",
+    "vue"
+  ],
+  "summaryZh": "Elpis is a TypeScript full-stack framework for building and maintaining web apps with AI coding assistants. Share business rules across HTTP endpoints and optional agents. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "Coding"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 89,
+  "relevanceScore": 62,
+  "totalScore": 87
+}
