@@ -1,0 +1,40 @@
+{
+  "slug": "google-deepmind-gbench",
+  "featuredDate": "2027-01-01",
+  "fullName": "google-deepmind/gbench",
+  "name": "gbench",
+  "owner": "google-deepmind",
+  "repoUrl": "https://github.com/google-deepmind/gbench",
+  "homepage": "https://google-deepmind.github.io/gbench/",
+  "description": "Evaluation, serving performance, and release-readiness benchmark harness for Gemma and open-weights LLMs.",
+  "language": "Python",
+  "stars": 367,
+  "forks": 79,
+  "openIssues": 38,
+  "createdAt": "2026-10-30T00:44:55Z",
+  "updatedAt": "2027-01-01T05:56:43Z",
+  "pushedAt": "2027-01-01T05:32:16Z",
+  "topics": [
+    "ai-evals",
+    "benchmark",
+    "evaluation",
+    "gemma",
+    "llm",
+    "multimodal",
+    "open-models",
+    "vllm"
+  ],
+  "summaryZh": "Evaluation, serving performance, and release-readiness benchmark harness for Gemma and open-weights LLMs. 这是偏视觉和多模态方向的项目，适合关注图像理解与感知交互。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
+  "tags": [
+    "Vision",
+    "Infra",
+    "Model"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 86,
+  "relevanceScore": 69,
+  "totalScore": 87
+}

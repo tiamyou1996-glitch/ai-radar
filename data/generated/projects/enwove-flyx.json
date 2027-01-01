@@ -1,19 +1,19 @@
 {
   "slug": "enwove-flyx",
-  "featuredDate": "2026-12-26",
+  "featuredDate": "2027-01-01",
   "fullName": "enwove/flyx",
   "name": "flyx",
   "owner": "enwove",
   "repoUrl": "https://github.com/enwove/flyx",
   "homepage": "https://enwove.ai/product/flyx",
-  "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+  "description": "FLYX is a Zero-dependency local LLM inference engine in a ~80 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
   "language": "C++",
-  "stars": 439,
-  "forks": 64,
-  "openIssues": 21,
+  "stars": 489,
+  "forks": 72,
+  "openIssues": 24,
   "createdAt": "2026-11-23T08:48:17Z",
-  "updatedAt": "2026-12-26T05:18:45Z",
-  "pushedAt": "2026-12-26T06:30:03Z",
+  "updatedAt": "2027-01-01T07:44:22Z",
+  "pushedAt": "2027-01-01T08:02:22Z",
   "topics": [
     "anthropic-api",
     "cpp",
@@ -26,7 +26,7 @@
     "openai-api",
     "speculative-decoding"
   ],
-  "summaryZh": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard. 它主要面向代码场景，适合做 AI 编程助手、代码生成或自动修复。",
+  "summaryZh": "FLYX is a Zero-dependency local LLM inference engine in a ~80 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard. 它主要面向代码场景，适合做 AI 编程助手、代码生成或自动修复。",
   "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
   "fitFor": "适合做推理服务、模型部署、性能优化的工程团队。",
   "tags": [
@@ -36,7 +36,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 87,
+  "qualityScore": 88,
   "relevanceScore": 69,
   "totalScore": 88
 }

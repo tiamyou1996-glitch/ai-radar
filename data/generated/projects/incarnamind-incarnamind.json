@@ -1,6 +1,6 @@
 {
   "slug": "incarnamind-incarnamind",
-  "featuredDate": "2026-12-27",
+  "featuredDate": "2027-01-01",
   "fullName": "IncarnaMind/IncarnaMind",
   "name": "IncarnaMind",
   "owner": "IncarnaMind",
@@ -10,10 +10,10 @@
   "language": "TypeScript",
   "stars": 863,
   "forks": 64,
-  "openIssues": 159,
+  "openIssues": 162,
   "createdAt": "2023-08-25T14:13:15Z",
-  "updatedAt": "2026-12-20T13:21:17Z",
-  "pushedAt": "2026-12-27T06:58:09Z",
+  "updatedAt": "2026-12-31T21:05:31Z",
+  "pushedAt": "2027-01-01T08:00:48Z",
   "topics": [
     "ai-agents",
     "ai-assistant",
