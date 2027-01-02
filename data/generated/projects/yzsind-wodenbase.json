@@ -1,0 +1,38 @@
+{
+  "slug": "yzsind-wodenbase",
+  "featuredDate": "2027-01-02",
+  "fullName": "yzsind/wodenbase",
+  "name": "wodenbase",
+  "owner": "yzsind",
+  "repoUrl": "https://github.com/yzsind/wodenbase",
+  "homepage": null,
+  "description": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
+  "language": "Rust",
+  "stars": 638,
+  "forks": 63,
+  "openIssues": 26,
+  "createdAt": "2026-11-16T22:52:44Z",
+  "updatedAt": "2027-01-02T07:37:17Z",
+  "pushedAt": "2027-01-02T07:37:03Z",
+  "topics": [
+    "agent",
+    "data",
+    "database",
+    "mysql",
+    "postgresql",
+    "rag",
+    "rust"
+  ],
+  "summaryZh": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval. 这类项目更偏执行与编排，适合搭自动化工作流或多代理系统。",
+  "whyItMatters": "最近仍在高频更新，仓库成熟度和社区基础都不错。",
+  "fitFor": "适合想做自动化助手、多 Agent 编排和企业工作流的团队。",
+  "tags": [
+    "Agent",
+    "RAG"
+  ],
+  "source": "github",
+  "trendScore": 98,
+  "qualityScore": 86,
+  "relevanceScore": 66,
+  "totalScore": 87
+}

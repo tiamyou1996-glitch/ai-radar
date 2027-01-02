@@ -1,6 +1,6 @@
 {
   "slug": "yuga-hashimoto-and-code",
-  "featuredDate": "2026-12-28",
+  "featuredDate": "2027-01-02",
   "fullName": "yuga-hashimoto/and-code",
   "name": "and-code",
   "owner": "yuga-hashimoto",
@@ -8,12 +8,12 @@
   "homepage": "https://yuga-hashimoto.github.io/and-code/",
   "description": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
   "language": "Kotlin",
-  "stars": 636,
-  "forks": 72,
-  "openIssues": 18,
+  "stars": 658,
+  "forks": 70,
+  "openIssues": 9,
   "createdAt": "2026-07-19T02:05:04Z",
-  "updatedAt": "2026-12-28T05:05:39Z",
-  "pushedAt": "2026-12-28T07:57:05Z",
+  "updatedAt": "2027-01-02T07:35:11Z",
+  "pushedAt": "2027-01-02T07:26:22Z",
   "topics": [
     "ai",
     "ai-agent",
@@ -46,7 +46,7 @@
   ],
   "source": "github",
   "trendScore": 98,
-  "qualityScore": 89,
+  "qualityScore": 90,
   "relevanceScore": 69,
-  "totalScore": 88
+  "totalScore": 89
 }
